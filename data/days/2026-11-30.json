@@ -1,0 +1,1048 @@
+{
+  "date": "2026-11-30",
+  "picked_at": "2026-11-30T23:18:27Z",
+  "market_mood": "Markets are bouncing back from a rough November, with tech and chips rebounding and Black Friday data pointing to a solid holiday season, while energy news is dominated by soft oil prices and a big midstream merger.",
+  "self_check": "My high-confidence calls have been badly wrong (14%) while low-confidence ones have done best, and mergers and geopolitics are my strongest themes, so today I stuck to deal-driven ideas and kept confidence at medium or low.",
+  "picks": [
+    {
+      "ticker": "TRGP",
+      "company": "Targa Resources",
+      "direction": "bullish",
+      "confidence": "medium",
+      "reason": "Targa agreed to buy Kinetik for $13.3B in cash and stock; acquirers often dip at first, but the Permian gathering scale and synergy story tends to be digested positively over weeks.",
+      "sources": [
+        39,
+        68
+      ],
+      "theme": "Mergers & deals",
+      "target_pct": 7,
+      "stop_pct": 5,
+      "target_price": 310.12,
+      "stop_price": 275.34
+    },
+    {
+      "ticker": "BRX",
+      "company": "Brixmor Property Group",
+      "direction": "bullish",
+      "confidence": "low",
+      "reason": "Brixmor received final court approval for its acquisition of Slate Grocery REIT, adding grocery-anchored centers that tend to be steady cash generators.",
+      "sources": [
+        1
+      ],
+      "theme": "Mergers & deals",
+      "target_pct": 5,
+      "stop_pct": 4,
+      "target_price": 32.02,
+      "stop_price": 29.28
+    },
+    {
+      "ticker": "CTAS",
+      "company": "Cintas",
+      "direction": "bullish",
+      "confidence": "low",
+      "reason": "Reports of a 'last rites' meeting on the UniFirst deal suggest the merger may be abandoned or repriced; walking away removes an overhang and integration risk for Cintas.",
+      "sources": [
+        10
+      ],
+      "theme": "Mergers & deals",
+      "target_pct": 5,
+      "stop_pct": 4,
+      "target_price": 237.09,
+      "stop_price": 216.77
+    },
+    {
+      "ticker": "MDT",
+      "company": "Medtronic",
+      "direction": "bullish",
+      "confidence": "low",
+      "reason": "FDA approved Symplicity Spyral+, the first renal denervation catheter optimized for radial access, expanding a growth product in hypertension care.",
+      "sources": [
+        66
+      ],
+      "theme": "Health & biotech",
+      "target_pct": 5,
+      "stop_pct": 4,
+      "target_price": 99.48,
+      "stop_price": 90.95
+    },
+    {
+      "ticker": "ASR",
+      "company": "Grupo Aeroportuario del Sureste",
+      "direction": "bullish",
+      "confidence": "low",
+      "reason": "Announced merger with Inversiones y T\u00e9cnicas Aeroportuarias simplifies its structure.",
+      "sources": [
+        2
+      ],
+      "theme": "Mergers & deals",
+      "target_pct": 6,
+      "stop_pct": 4,
+      "target_price": 287.6,
+      "stop_price": 260.47
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "ticker": "SPY",
+      "note": "Up 6% in a week as the market rebounds from November's drop; Black Friday strength and chip gains are supporting sentiment."
+    },
+    {
+      "ticker": "QQQ",
+      "note": "Tech just had its worst November since 2008 but is leading the rebound, with cybersecurity and semis extending gains."
+    },
+    {
+      "ticker": "DIA",
+      "note": "No major news today beyond the broad market bounce."
+    },
+    {
+      "ticker": "AAPL",
+      "note": "No major company news; mentioned only in a piece about tokenized stocks on Coinbase infrastructure."
+    },
+    {
+      "ticker": "MSFT",
+      "note": "AWS is adding productivity tools to Quick to compete directly with Microsoft 365, a modest competitive headline."
+    },
+    {
+      "ticker": "NVDA",
+      "note": "Tightening AI chip export safeguards as Jensen Huang heads to Congress, plus an expanded buyback; the stock rose with the chip rebound."
+    },
+    {
+      "ticker": "AMZN",
+      "note": "AWS is pushing into productivity software, and Amazon blocked Meta's shopping agent from its site, both small positives for its moat."
+    },
+    {
+      "ticker": "GOOGL",
+      "note": "Tech sector gains lifted it; AWS's productivity push is a mild competitive headwind for Workspace."
+    },
+    {
+      "ticker": "META",
+      "note": "Reuters found Meta's AI shopping agent Muse largely failed a holiday test and Amazon blocked it, a dent in its AI consumer story."
+    },
+    {
+      "ticker": "TSLA",
+      "note": "Reported SpaceX merger talks dominate the story, while its bitcoin stake gave back nearly all last quarter's paper gain."
+    },
+    {
+      "ticker": "JPM",
+      "note": "No major direct news; financials lagged the broader rebound last week."
+    },
+    {
+      "ticker": "XOM",
+      "note": "Oil marked its first monthly loss since June, a headwind, though dividend-focused coverage keeps it in favor with income investors."
+    },
+    {
+      "ticker": "GLD",
+      "note": "Gold is heading for a third monthly drop on a stronger dollar and rate-hike bets."
+    },
+    {
+      "ticker": "TLT",
+      "note": "Rate-hike expectations and a firmer dollar are pressuring long bonds."
+    }
+  ],
+  "top_buys": [
+    {
+      "ticker": "TRGP",
+      "company": "Targa Resources",
+      "direction": "bullish",
+      "confidence": "medium",
+      "pitch": "Acquirer in a $13.3B Permian midstream consolidation that should look accretive once the dust settles.",
+      "why": "Targa is buying Kinetik in cash and stock, consolidating Permian gathering and processing where scale drives margins. Acquirer shares often dip on announcement day and recover as analysts model synergies. Midstream cash flows are less exposed to the soft oil price than producers.",
+      "risks": "Acquirers can stay under pressure on share issuance and leverage concerns, and a weak energy tape would hold it back.",
+      "watch": "Analyst notes and any synergy or leverage targets detailed in the deal call.",
+      "sources": [
+        39
+      ],
+      "theme": "Mergers & deals",
+      "target_pct": 7,
+      "stop_pct": 5
+    },
+    {
+      "ticker": "MDT",
+      "company": "Medtronic",
+      "direction": "bullish",
+      "confidence": "low",
+      "pitch": "First-of-its-kind FDA approval expands its renal denervation franchise in a huge hypertension market.",
+      "why": "The FDA approved Symplicity Spyral+, the only RDN catheter in the US optimized for radial access, which makes the procedure easier for physicians to adopt. Renal denervation has been a key growth bet for Medtronic and easier access can speed uptake. The stock is a low-volatility large cap, so the risk is contained.",
+      "risks": "Reimbursement and adoption take time, so revenue impact may be slow and the news may be largely ignored.",
+      "watch": "Commentary on RDN procedure volumes and reimbursement at the next earnings update.",
+      "sources": [
+        66
+      ],
+      "theme": "Health & biotech",
+      "target_pct": 5,
+      "stop_pct": 4
+    },
+    {
+      "ticker": "CTAS",
+      "company": "Cintas",
+      "direction": "bullish",
+      "confidence": "low",
+      "pitch": "Signs the UniFirst deal may be called off would remove a costly overhang.",
+      "why": "The widening UniFirst/Cintas spread and a reported 'last rites' meeting suggest the acquisition could collapse. Cintas shares have been pressured on the prospect of a large, dilutive purchase, so abandoning it typically relieves that pressure. The core uniform-rental business remains steady.",
+      "risks": "If the deal instead proceeds at a high price, the shares could stay under pressure; the story is based on a report, not confirmation.",
+      "watch": "An official statement from either company on the deal's status.",
+      "sources": [
+        10
+      ],
+      "theme": "Mergers & deals",
+      "target_pct": 5,
+      "stop_pct": 4
+    },
+    {
+      "ticker": "BRX",
+      "company": "Brixmor Property Group",
+      "direction": "bullish",
+      "confidence": "low",
+      "pitch": "Court clearance lets Brixmor close its grocery-anchored acquisition and move on to integration.",
+      "why": "The Ontario court gave final approval to the Slate Grocery REIT deal, removing the main closing hurdle. Grocery-anchored centers produce steady, inflation-resistant rents that fit Brixmor's portfolio. Real estate has lagged the rebound, leaving room to catch up if rate fears ease.",
+      "risks": "Higher rates are a direct headwind for REITs, and integration and funding costs could pressure near-term earnings.",
+      "watch": "The deal closing and any updated FFO guidance from Brixmor.",
+      "sources": [
+        1,
+        47
+      ],
+      "theme": "Mergers & deals",
+      "target_pct": 6,
+      "stop_pct": 4
+    },
+    {
+      "ticker": "ASR",
+      "company": "Grupo Aeroportuario del Sureste",
+      "direction": "bullish",
+      "confidence": "low",
+      "pitch": "Announced merger with Inversiones y T\u00e9cnicas Aeroportuarias simplifies its structure.",
+      "why": "ASR is merging with its affiliate ITA, which typically streamlines ownership and can unlock value for shareholders. Airport operators have steady traffic-linked cash flows. Such structural clean-ups are often underappreciated at first.",
+      "risks": "Terms may prove dilutive, and Mexican regulatory or currency swings can offset any benefit.",
+      "watch": "Details of the merger terms and any shareholder vote date.",
+      "sources": [
+        2
+      ],
+      "theme": "Mergers & deals",
+      "target_pct": 6,
+      "stop_pct": 4
+    }
+  ],
+  "summary": {
+    "big_story": "Targa's $13.3B purchase of Kinetik headlines a busy deal day, while a tech rebound and solid Black Friday numbers steady a market recovering from a weak November.",
+    "top_pick": "Targa Resources: a large, strategically clean Permian midstream acquisition that the market usually warms to over the following weeks.",
+    "watch": "Watch whether the Cintas/UniFirst deal is formally called off and whether holiday retail momentum holds into Cyber Week data."
+  },
+  "dropped": {
+    "KNTK": "too jumpy (usually moves 3.6% a day)",
+    "ANF": "too jumpy (usually moves 5.9% a day)",
+    "NET": "too jumpy (usually moves 5.9% a day)",
+    "ASML": "too jumpy (usually moves 4.4% a day)"
+  },
+  "headlines": [
+    {
+      "headline": "Slate Grocery REIT Receives Final Court Approval for Acquisition by Brixmor and Everview",
+      "source": "BusinessWire",
+      "time": "2026-11-30 22:46 UTC",
+      "summary": "TORONTO--(BUSINESS WIRE)--Slate Grocery REIT (TSX: SGR.U) (TSX: SGR.UN) (the \u201cREIT\u201d), an owner and operator of U.S. grocery-anchored real estate, today announced that the Ontario Superior Court of Justice (Commercial List) has issued a final order approving the previously announced transaction (the ",
+      "url": "http://www.businesswire.com/news/home/20261130475504/en/Slate-Grocery-REIT-Receives-Final-Court-Approval-for-Acquisition-by-Brixmor-and-Everview/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567047386/bw_flnhy4.jpg",
+      "about": ""
+    },
+    {
+      "headline": "Grupo Aeroportuario del Sureste to merge with Inversiones y T\u00e9cnicas Aeroportuarias",
+      "source": "SeekingAlpha",
+      "time": "2026-11-30 22:08 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4677558-grupo-aeroportuario-del-sureste-to-merge-with-inversiones-y-tecnicas-aeroportuarias?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "Families divided as Estonia shuts border with Russia - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 22:02 UTC",
+      "summary": "Families divided as Estonia shuts border with Russia\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHNZODFob2xmY2xLMXdZSHY5ZFF4MnpGRGYyLTV1YUhualZzbWl6OUM2Z0VpcTZ4clpkUXR2QjlhYXBiczBwQl9rUlRVVi1Ob05xaUM3UmNiUkR2MW92VTV3ckdnWk5SR3lGYUxseW5LRmFIMzNWdXVNa21nSDdva1laSGZuMldZdmw4bUUybFl6WnFKUGJWMXpOX0MxelU?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "MPT agrees to sell Phoenix-area hospital portfolio for $235M",
+      "source": "SeekingAlpha",
+      "time": "2026-11-30 21:16 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4677523-mpt-agrees-to-sell-phoenix-area-hospital-portfolio-for-235m?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "Reservoir Media jumps on report it's near sale to top holders",
+      "source": "SeekingAlpha",
+      "time": "2026-11-30 20:58 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4677513-reservoir-media-jumps-on-report-its-near-sale-to-top-holders?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+      "source": "CNBC",
+      "time": "2026-11-30 20:53 UTC",
+      "summary": "Shoppers turned out in force on Friday, a promising sign for retailers heading into the year's most important sales stretch.",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108234443-1764600592348-gettyimages-2248313265-BLACK_FRIDAY_SHOPPING.jpeg?v=1766493674&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 20:20 UTC",
+      "summary": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RqWEdfWjBmVFFoMng1bm5mQnZmMUlqMFgydjZsUk9tLXQ4UjhLTmliVEZDc3RCaWV4T09FMEhkYjNneUYtYjY0NWFGMGlSdkh5T2FHYUdkM3VnaS1hUk9zVVl2cTYwTmU4X2tkZDFGU2NDazlTc2dhWFZPRGF3NlJMSUxIWlBUaEl2MjZYYTgtVU1OeEFzc3pXTTRPYndXODhlQ2tZRDZhZHo3SDhvOGZCaldvM0k?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "source": "CNBC",
+      "time": "2026-11-30 19:51 UTC",
+      "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108557930-1795474352613-gettyimages-2306083518-AFP_D8EF7G3.jpeg?v=1796066055&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
+      "source": "CNBC",
+      "time": "2026-11-30 19:25 UTC",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108313286-1779984887610-gettyimages-2276728593-jung-awssummi260520_npoGy.jpeg?v=1779984913&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "UniFirst/Cintas spread widens on report of 'last rites' meeting today",
+      "source": "SeekingAlpha",
+      "time": "2026-11-30 18:58 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4677481-unifirst-cintas-spread-widens-on-report-of-last-rites-meeting-today?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "Toyflation? US holiday shoppers face rare price rises for playthings - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 18:56 UTC",
+      "summary": "Toyflation? US holiday shoppers face rare price rises for playthings\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEt5LXZ6ZGdJZVdnbjZkanRLOVd6cGdjQlZuN3dLSEkyOFFCanNLZGhTX1Bwb3hKR1pYTklCdUxlNzM1ODFzbml1YkJ2dzN3aEpxT2hrMEVUVE93SkRlbEg2SERINjdNek8tcWdxQnBDR1oxdC1iZmNZZ0dScHNOT3liMlNwdm9PLV9pZmhPLXdFT2RIXzhIMmtWSm1nREJsRE5XN2FlQXRkX3hCOHlqektVbkVodjI3ckt0SGhpVk9NZw?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Assad adviser wanted over 2013 chemical attacks arrested in Beirut, sources say - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 18:47 UTC",
+      "summary": "Assad adviser wanted over 2013 chemical attacks arrested in Beirut, sources say\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOExVam9SUmV2WHJSOFBFZ3k4dFZxYUYzSjhHb3ZHU1djaFRiNmdab0xITDlPYTMxWHo2RDRNQk5qZi1tdXRHazRJc3RlVm5RektPaWlMekd5VnFsalpvZHZPOVBGcG8zTHpYSEZ6bDhHdVI5clNYSEpOdnIzSEhMN0pQNWl3RFZZcXRkUy1SN01sZHlPbV80Y1hJWU1CbGFLMU1NX0UxOXBLZEd3cXlBS0IySksyMzZLclYxTnJHNkF6YThUTkxsLQ?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Netflix taps seasoned WBD execs for new film label",
+      "source": "CNBC",
+      "time": "2026-11-30 18:42 UTC",
+      "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+      "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108210243-1760038450811-gettyimages-2239555767-BLOOMBERG_SCREENTIME.jpeg?v=1796060500&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 17:30 UTC",
+      "summary": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Explainer: Is Israel's Eisenkot close to forming a government? - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 17:19 UTC",
+      "summary": "Explainer: Is Israel's Eisenkot close to forming a government?\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Cramer likes this transport stock and sees knock-on benefits from Anthropic's comeback",
+      "source": "CNBC",
+      "time": "2026-11-30 17:12 UTC",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/cramer-likes-this-transport-stock-and-sees-knock-on-benefits-from-anthropics-comeback.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108325792-1782248070129-gettyimages-2282993115-_04a9117_qr8jidfc.jpeg?v=1782248250&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Don\u2019t make yourself indispensable at work, says expert: You\u2019ll \u2018accidentally trap yourself\u2019",
+      "source": "CNBC",
+      "time": "2026-11-30 17:05 UTC",
+      "summary": "Executive coach Melody Wilding, author of \"Managing Up,\" shares signs you're indispensable \u2014 and unpromotable \u2014 and how to escape the trap and get ahead.",
+      "url": "https://www.cnbc.com/make-it/2026/11/30/dont-make-yourself-indispensable-at-work-executive-coach.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108559752-1795664096469-gettyimages-1322304331-pi-2184763.jpeg?v=1795665052&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "We're booking profits in an industrial stock hovering near record highs",
+      "source": "CNBC",
+      "time": "2026-11-30 16:33 UTC",
+      "summary": "This marks our third trim of the stock this month.",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/were-booking-profits-in-an-industrial-stock-hovering-near-record-highs-.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108550258-1794502895373-gettyimages-2304263485-US_STOCKS.jpeg?v=1794502956&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+      "source": "CNBC",
+      "time": "2026-11-30 15:57 UTC",
+      "summary": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108558510-17955382252025-12-03t204444z_113434763_rc279ia3tyb1_rtrmadp_0_nvidia-huang-congress.jpeg?v=1795538273&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982 - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 15:49 UTC",
+      "summary": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemZ0VjlObG5vbzU4Q1pndEJWeXp2RkJWNTVNekJaRmRFNi1wY0N6WE5kUFVMeDFKOVFzTEpLdHN1Tl83VGdjSnlGZWE2TUg1MXVWaExHVnhUZE1nN0Y2NGdiYmd4LU8yV2V1MmJtZV8wV1hNZkZaRmEwTVhqT05yam1nWk1qN1RJOE9nZ0V3Z2tuUW1QWjhyck1scndTWkZTUnZVUTR2d3ZRWGpncmVIN0NwcTB1UUFVU2o0eHplNA?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 15:41 UTC",
+      "summary": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+      "source": "CNBC",
+      "time": "2026-11-30 15:32 UTC",
+      "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108555372-1795102552807-gettyimages-2305321046-ANTHROPIC_IPO.jpeg?v=1795102574&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "India cuts windfall tax on diesel and jet fuel exports - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 15:29 UTC",
+      "summary": "India cuts windfall tax on diesel and jet fuel exports\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGYzOVZVLWdWa3FPc3VZVlJyOFQwNmlIVVVfM3NsWFRUTGNsSjBjcDdfclpjNDBHZDV0cWFLel9oWTUwbTNtLWl2QURRRFlLMjh4clJVdVRDSF9MV05jU2ZLOTdOTWlUcEVZallMeS1OOVNqOFJ4Wi1RWWZyUEIwZm5BYmdPa0hEa1B6OS1MWmp5RXNxbGZkbUs5dHJiYXNRMURPZ2cxVG4?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "First Citizens trades up after disclosing United Fidelity deal details",
+      "source": "SeekingAlpha",
+      "time": "2026-11-30 15:22 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4677356-first-citizens-trades-up-after-disclosing-united-fidelity-deal-details?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "EXCLUSIVE: Ukraine considers grain transit by rail through Belarus to Baltic, sources say - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 15:17 UTC",
+      "summary": "EXCLUSIVE: Ukraine considers grain transit by rail through Belarus to Baltic, sources say\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV0RPWUc5TFZJUndrRGVPbzZmZnY4bExXbEtpMVduUWxPZU82d3BDek5HQ25hUHpDTTNKZEkzM25PdnFOai1TOGx0MWpxQlpMVWZXMG5BZm5DYm85a3B5ZEZoNHg4dkxWbDNYTWJReFh2Y3kyMWVhQkZhaXRmMFdpaHJKdGtrXzRIOURRYk9ZVld5Z21MOVJNclRSSEFIdXlwaE9LdFI1U3plMnpRWDBHUVZmc244MlRlVFhwVFFGVDY4d3YxLVZFUEZR?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Jailed Istanbul mayor gets Belgian degree that could let him run for president; prosecutor opens probe - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 15:05 UTC",
+      "summary": "Jailed Istanbul mayor gets Belgian degree that could let him run for president; prosecutor opens probe\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRE1VRHEwU0s3NzQ3cDJSRTBiWGR0bDhhdDhpYkVDNTJNWWlPQW9OYXExWm5BdzNPN1M3WERsWFNqbGhIV1FGX29fOS1zNGJRcWhsNWpxQUdJV2Z5TGxCWFhCZFQ4MVM4RXVkanl3ZEZMeEwwV19yMnZtTHZJNFozSFBUS282eWZpbUNuOHVYa2NOYXoxZWFpM2M5SVFmaWFweXJSN182dEpnenYwc19yWFY0WHpseEdRanotd194WHM1SjYxckZB?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "The workplace benefits Gen Z values more than older generations\u2014'Pretty soon, they're going to be the managers in the room'",
+      "source": "CNBC",
+      "time": "2026-11-30 15:00 UTC",
+      "summary": "Gen Zers make up 24% of the workforce, and they want their employers to provide free food and flexible hours.",
+      "url": "https://www.cnbc.com/make-it/2026/11/30/gen-z-workplace-benefits-free-food-flexibility-mentorship.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108559190-1795611223208-gettyimages-1663298209-grd01896.jpeg?v=1795611282&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Two Albanian men 'sorry' for burglary at Prince William and wife Kate's country home - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 14:37 UTC",
+      "summary": "Two Albanian men 'sorry' for burglary at Prince William and wife Kate's country home\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSU1DNGdoWnBSSnJBcGltSWNnbFB3RmY5am5XZkZGV2NmSXNjcnZnbFpKMllIbTRZc0R6cldlWXpNRXpLaXRiYTFtdjdWQ2ZyRmxlZ0tfSDBabmh5cnBnaGV1WE9OR21rV1BUX3YtdFY5Y3ZSWThkSEgxU0F4d2xpX2JBdFpXTnRnNndhaVhzV2NnV2FpeTBhYjF3NTJhREZQcGJvcGQ0SlktMWtTamdQV1ZB?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Neptune Insurance to buy Flow Flood in all-cash deal",
+      "source": "SeekingAlpha",
+      "time": "2026-11-30 14:33 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4677326-neptune-insurance-to-buy-flow-flood-in-all-cash-deal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "We're making a second buy in our other chip stock",
+      "source": "CNBC",
+      "time": "2026-11-30 13:52 UTC",
+      "summary": "We made the move now that we're no longer restricted from trading the stock.",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/were-making-a-second-buy-in-our-other-chip-stock.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108336929-1784339113574-Rockdale_Meta_3jpg.png?v=1784339259&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Axia to buy Plaza Retail REIT for C$5.42/trust unit in cash",
+      "source": "SeekingAlpha",
+      "time": "2026-11-30 13:30 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4677277-axia-to-buy-plaza-retail-reit-for-c542trust-unit-in-cash?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "Tehran plans daily power cuts as Iran faces energy shortages - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 13:23 UTC",
+      "summary": "Tehran plans daily power cuts as Iran faces energy shortages\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDgwWk5vNzh2WFBPb3hTTjdsTkZkd3ZuYVctSjNzUXpfQmpYM3hsVGYybGFMZGMwbjltNGdiOUY1X2hBd2pvbnUzV0k3aEUtQkl3QkNoV0RVZHNxdGtyOU8wVThtUUZ4Q0NOd0N3UmgyVnlHNDFiTjM1MU9xbVhyS1owVTJTMC04TFdwdDRJSEZaQUJRMDBPTkgzWm9RSDRvYlAtNTlkTHF5Q2Vmb2c?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Chiron Real Estate plans to sell outpatient medical business for cash proceeds of over $1B",
+      "source": "SeekingAlpha",
+      "time": "2026-11-30 13:13 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4677262-chiron-real-estate-plans-to-sell-outpatient-medical-business-for-cash-proceeds-of-over-1b?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "Magellan Copper and Gold to buy 50% stake in Royal Copper",
+      "source": "SeekingAlpha",
+      "time": "2026-11-30 13:12 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4677254-magellan-copper-and-gold-to-buy-50-stake-in-royal-copper?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "Puig shares gain after \u20ac1.2B Artessence deal",
+      "source": "SeekingAlpha",
+      "time": "2026-11-30 12:22 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4677161-puig-shares-gain-after-12b-artessence-deal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "Russia pledges to import more fuel as shortages worsen - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 12:16 UTC",
+      "summary": "Russia pledges to import more fuel as shortages worsen\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUHZDcG8tOVVXRk9aTi1EazEwNkJONmRuQTh5UnlQdnczbXFrc1BsZUY4N0ZLNTM4RWFjNldpSmxFTWhidmQ3MHgwX2lqZGpwaVI3UF9zRUFZQ01yVmc5MFNuWmZyQnJ4MlREUkJpM1l6QVdfTmpENVpPekpVeC1lZVpOZDdWaHRTT2ZBUllaWU91Mi1lc05tYlhaRi11ZENCdlE?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "India stocks roar back as foreign cash, earnings revive Nifty - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 11:43 UTC",
+      "summary": "India stocks roar back as foreign cash, earnings revive Nifty\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUViSGJEVURvMm0xcEZNMWExOXlvYnV1a3hyNFJiSG1mUFp4Q1NhOEx3NTlGc2VPdm54TDBPNW5qdEVTTnIzLURRZHpLTFhNcGxxUXNzNG0yek96VU5Yc3U2NGJvNW5qWlpJRmgyTmZhUGZyRUFyRnZ0SUMzODJuLWpodDloTzYwNjQ2Q3I4YV8yb1dURndBTW5QMGNDVnJONExGTE9Od2k?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "India's GDP growth beats forecasts as consumers keep spending - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 11:40 UTC",
+      "summary": "India's GDP growth beats forecasts as consumers keep spending\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Targa Resources to buy Kinetik Holdings in $13.3B cash and stock deal",
+      "source": "SeekingAlpha",
+      "time": "2026-11-30 11:30 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4677221-targa-resources-to-buy-kinetik-holdings-in-13_3b-cash-and-stock-deal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "KKR bids for Japan's CoCo Ichibanya at 39% premium",
+      "source": "SeekingAlpha",
+      "time": "2026-11-30 10:59 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4677217-kkr-bids-for-japans-coco-ichibanya-at-39-premium?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 10:45 UTC",
+      "summary": "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMnFsX3MzWEtVQ0VvMFBlRkxoU3F2ZHJETkRERzloM1pKemYzd2htcXlVdTRVeFpGNEo4QzNfblJNaVRBMkZXYnpxY1pLZHUxLWc2SlJZTzVTaUJDa0ZaaDRKYl9GTV9uLUEtRFVDQ0hnUE1yV1pHSUZ5dFU3WlpTRGVUdVhpd3luT2RoUjRQUDVTU3JNSzBvbThVdlhrbVVLajdLRUdubk5VenVHd3lwLWZ5d2I3YzFaQUN0WXEtMFF0T3ZqaDloUW1XdzNWdkl4eEtBWDBB?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Japan, UAE agree to triple joint oil stockpiling capacity in Japan - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 10:21 UTC",
+      "summary": "Japan, UAE agree to triple joint oil stockpiling capacity in Japan\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQVpuX0R2eXBuNF9UYWJpS3pGbmExR1dHYXQzQlk5SEcxZVgzUUNQZWpqbDJsRG4xRXZkd3N5VC1iSU5FQS1ldmpPUmZnRTZUd24yZno4Q2lGZmxtbFpOM0JSbXJ0N0NvOHM1bDhvRzIzNHVsdkxTNHduWlB0UEVfLVFBNUxPSnRZcno3azdIcWhKek1kQjQ2OEJjR1JEX3RJXzVrLTh3Y21oSWFGbHg1dQ?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "India seeks to make 'glaring example' of Bisleri in unsafe water case - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 09:53 UTC",
+      "summary": "India seeks to make 'glaring example' of Bisleri in unsafe water case\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBobXhXZTlGZEkta3JYbWt3RUdYZm1FZU8wSHd3dzhDal9CTXVpaGZVSldyVzlFR3FkQWhDQ3gxdFE0VWJpejlkQVpselJlV05PNF92Z3hzU0hjSDM3NC1EZlliSWttdTBoNzk3emxwdUtEaTJ5Si1zRzMtVTdIaXNuS0J3cUlEZFVkZEdqVklEN25rQ3p5MUdMVGdhQWVaVmJ5SURBeG1fdw?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "KKR to acquire majority stake in rigid packaging leader Logoplaste",
+      "source": "SeekingAlpha",
+      "time": "2026-11-30 09:01 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4677172-kkr-to-acquire-majority-stake-in-rigid-packaging-leader-logoplaste?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "Amazon's AWS adds tools to Quick productivity software to rival Google, Microsoft - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 08:05 UTC",
+      "summary": "Amazon's AWS adds tools to Quick productivity software to rival Google, Microsoft\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaTEwUlNhMzc5cXBFWnVXMGROaFE2WFhrUHhreDNuR0hfSnotY05ZUnVjNjh1LU9aWXUycDg1WmpDLS1ZanRHbHFUbDc3T1oyT0ZaeFk5cVdycU5nN281Y09aUkVtdklqMkpXWlBjMjhvZXJrLTJfdWxpaG5ra2RaRW84X0lGODdrTEpoLVg1U3pmT2pBN1cwM0Z6QVA0VEp1dXc4YzFHblRMWnFrR1FJaW0wOXNuN2Q4a0M2YXRnYXNxYXRXUGRYU1BvRENQYlk?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "COMMENTARY: LNG glut offers a bargain war-scarred buyers can\u2019t ignore - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 07:00 UTC",
+      "summary": "COMMENTARY: LNG glut offers a bargain war-scarred buyers can\u2019t ignore\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1o1MmxORkZ6dWlqdHB6OV9GTGVJZk1OWUY1Wk1kRGhBdEJzNHFCejRiLWhqZHQ5a1oyYmZOcEQ0NmNtdXNMNWlIWGEtNTd6cHVVbUV3VjJOelZMSGx6YUJ3VHhxaWFnUmkzdmZMM29kVThXOUQyb2RQLW1LUlVfbHp4SEJ2WXEzQ0xyeGJWOTd1YjVWYWZEcWJ1UjFDeDJBdkxzTXJuaHJkVF9pc2t6OVVPTk1WN3owWERWQV9kekw?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Gold heads for third monthly drop on higher dollar and rate-hike bets - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 03:50 UTC",
+      "summary": "Gold heads for third monthly drop on higher dollar and rate-hike bets\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVpmdHYtYURmSG1wWUlZNGJCbzh3a3ZwSXlrSzlVRlpRRng4R2lxcURUNmVRdG9Gb3U2Tng3RFVmakFIODkyelFoQ2U3aHhGTHo2YnVQV3QyV3A2OVZ6OHNzRmQ1RExUVTJWelJGbkhHaVdwVzI2NFRhUkNrUEVJeTJPMEdzMjQwQkxsVElOazBZTGFydEJKbi1iQW1QTm1FVjJEdFB1YmVETEE?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 03:06 UTC",
+      "summary": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0M5M1o3am1oVU9wUGRWZ09zVGJqR2tWNU44ZG9aSkFBOE5FemE1UnkzT29SS1ZoRjNuS202N1c1djFaX29aMUZyY01SR3VmWjFZZkl6cHZjQTZqNkQ1YUVIdnA3QWdNeHozVzBIbTJHR0dQdkdGRUlrWmdzUUR0cHhCS1ViNTlNYnRhdExWeE04bEdtOUhyNTlRNkpXekN4MGY2MnhrSEhRcjR2NXpYS2VnUmhfODRF?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Oil falls and marks first monthly loss since June on Middle East exports - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 01:43 UTC",
+      "summary": "Oil falls and marks first monthly loss since June on Middle East exports\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "North Korean leader Kim Jong Un will visit China, Xinhua reports - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-30 01:12 UTC",
+      "summary": "North Korean leader Kim Jong Un will visit China, Xinhua reports\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXgyM0tqZ1lJTVVWUWZOeGlfX3Eya3FCcE9WajlFamhiM3d1V201cVpITDA0LW9DT2RBWktteDBBRGptSWt3ek5UMFhGc1M5d3R6MmY1Mmd5TTlQZkhIbk1tbktNRDJkOXZuYjZqTXBvV0JYWWhHRG1jN01MTkRzNjN0eVZ4SldZNmMwVTNfT01uWGJJTFV2ekhDenowS1pmcG1OX1UydE1Ra2EwVEpibA?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-29 23:27 UTC",
+      "summary": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFRZSGEyS00tRF9OcEhxMlJnM3p0WUJudnRPM2NteExfTDd5ZnU4cjg5RDM4UGZKVE5vTzR3RlJiMnZhTkZwaDNlbFRPdW1JS25KdWxvN0k3WDlZOXl4emRYR3J3QnVLdzMzNW8wM3lzOHJra0NLdnpRdEtTaWduRi1ucXV3OEF0SFpIZU9rYVNycW42MTZNQlhJWWN0VG5JNEZmUTJody03WFBPSFlPX2hyeW0zYWhnaEpDQUM1Y044Y1J5eXY0?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Europe loses its loudest left-wing leader as Spain's Sanchez quits - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-29 22:39 UTC",
+      "summary": "Europe loses its loudest left-wing leader as Spain's Sanchez quits\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUJVMEE4TVBjODVWZGxxR2UtNnZwNFdVdWdCWUpSb1B5bzk0OFB0c2hBWnVIMnpBRnp4UFVhQW5OU05fUHQ2UVlEaF9MWHJ2elMwMTFvWFc5M3N1a0tyZW9JNGFHS1p1SzNmdDQteDRFRGRsekdzTFI2bWh0QXZfMk9ERTNUd1p4V3g3blpNUWJsR3JzVHc0YWVaRXNZM0pTR25NRk1pQWptRUZrdjBwSE5RQ1A?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Spain's PM Sanchez concedes defeat in election, EFE reports - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-29 21:59 UTC",
+      "summary": "Spain's PM Sanchez concedes defeat in election, EFE reports\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVlKampCb0wxclQ1VkZNX0pQNHJpbmVmc0NoaXNNUFNVYVIyajIzS05BSENZVUFHTkNNWi1ZWXlTYnU4c0lEa1kteGtxcEhhRC11RnhpbXNROTltYi1RemFIcGItTUxUUEY1OTZIQjNKbUpCX3RvdFpScF9GWjdqem9CWnpFaC1nUVVzVlEwcWlSNU92REhxRTFBbWlGSEtqSjRfSWp3?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+      "source": "CNBC",
+      "time": "2026-11-29 21:37 UTC",
+      "summary": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
+      "url": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108549916-1794487528395-gettyimages-2212776462-_d1_0371_ey3o2xbd.jpeg?v=1795450267&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-29 17:39 UTC",
+      "summary": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlR4dWVndlhrR3o0OVZzQ0VsVlhZZjB0RXQydC16Ym1fMTU5bnZBUVByQ1dsVzA2WVN4dHB2NkpFaHIzb3pydEM3NU9nZmR3Ql9wMWRhVDdFUGE5cTRBU3NpakZHa0R2dDFFdE9yNF9fM1psaGppWGloMm9rSnRhalZqazlzTUR4dVhLLVFvcjU1ams1ZjhzWDI0MUwwa05seDE5djVBcWg3SzVyZ3U1emZjTG1jelBkQmxaZnhRbHN3SzI0VU44?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-29 17:26 UTC",
+      "summary": "Israel's Eisenkot plays down unity government option after meeting Netanyahu\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "4 big things we're watching in the stock market in the week ahead",
+      "source": "CNBC",
+      "time": "2026-11-29 15:49 UTC",
+      "summary": "Stocks will look to build on Friday's momentum as they enter the final month of 2026.",
+      "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108139648-1746134589250-GettyImages-2188101054.jpg?v=1794627082&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Gunmen kill 11 coal miners in Pakistan's Balochistan - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-29 15:46 UTC",
+      "summary": "Gunmen kill 11 coal miners in Pakistan's Balochistan\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTdJbjhDN0EyQmNWM2dfNHltQzFiLUZCSTdXcW9udnJKLTJ1LXZHbmRrR0xqVGp5ZGhXTkdaQ18yLXJTQk5Ld2hZaTdRUXZLVVk2MHp0VTlTMXFUUVJVLW1VeTJ3NktoYmFpM2k1U3Y1ZkxCMXVLUXJnSWtDelREZ3ZZTVZJMnFyT0g5V2NCVHNwZGlLTW9TWExHbWwxbXFYMnlVa05R?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Emerging markets will overtake developed economies by 2034, report says - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-29 15:03 UTC",
+      "summary": "Emerging markets will overtake developed economies by 2034, report says\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkp3VHJWQjJlbzJpSFV0MmxFWXhFcjRxbFV4OVdxUmgzdU1EbUpyVGRaZG9HMjZPRVp1bG5VU21QdFpBRko1d1BUZnZqejlmLWhZR1pkODduQVVMWXRfOVlaLWh1VGdKQ3V3RjNNMXRGdWdwZmpvUzNtbHdFM0FXS3k5VmhvQ3ZQUmVxOUNLMXNKUW1HUTIxNFlMN1Y2MEptLXF3TTJCOTZ1NVB1NGYxVXNzX3FiZlBCakE?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Iran presses for border security as Iraqi security official visits Tehran - Reuters",
+      "source": "Reuters",
+      "time": "2026-11-29 14:35 UTC",
+      "summary": "Iran presses for border security as Iraqi security official visits Tehran\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmtWVENkdzUwWUY2aU5DTllLSklrdEtFS3o4ekwwamJmWHY2d2tiNzNldk5CS3NETVFSX0VZckE5SWlmWkxwLXBYNldXVHJCMHc4VnBpNWI3VHFNYkZXbVd3dVJ1QV9aLWl0S1k4UFhEaEs4N2h6QlowM0Y2Z1VhTElUTFUtSlpyUXJBeTZNOWMtY3dsY1VCSGlFSVJ1ellKbGR5Y1VkWFJJcXV0UjdIYldCSEpXTkg0eGVISQ?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "NVIDIA (NVDA) Is Expanding Its Buyback Program as AI Spending Drives Revenue Growth",
+      "source": "Yahoo",
+      "time": "2026-11-30 21:50 UTC",
+      "summary": "TCW Funds, an investment management firm, published its third-quarter 2026 investor letter for the \u201cTCW Durable Growth ETF (GRW)\u201d. A copy of the letter can be downloaded here. The ETF returned -4.41%, underperforming the S&P 500 Index, which gained 2.30%, as the benchmark\u2019s gains were largely driven",
+      "url": "https://finnhub.io/api/news?id=de89546928ab6a23e9d80194d5008417acf1262f196175a23b72e622f44985ca",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "NVDA"
+    },
+    {
+      "headline": "Point72 Makes a Big Bet as NVIDIA (NVDA) Continues to Benefit from Strong AI Demand",
+      "source": "Yahoo",
+      "time": "2026-11-30 21:47 UTC",
+      "summary": "We just published our list of Billionaire Steve Cohen\u2019s 10 Biggest New Buys for 2027 and NVIDIA Corporation (NASDAQ:NVDA) ranked 6th on this list. Steve Cohen\u2019s Point72 Asset Management filed its Q3 2026 13F with the SEC on November 16, reporting approximately $90 billion in holdings as of September",
+      "url": "https://finnhub.io/api/news?id=907e4c313e4a2d506515e6e0079b59b4b4df4d10d5a0c7f27541cbfea97217c8",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "NVDA"
+    },
+    {
+      "headline": "Want $21,000 In Passive Income? Invest $120,000 In Each of These 5 Dividend Stocks",
+      "source": "Yahoo",
+      "time": "2026-11-30 21:47 UTC",
+      "summary": "A $600,000 nest egg spread across five blue-chip payers sounds like a comfortable retirement paycheck, until you see how far it falls from six figures. One name offers the biggest yield and the thinnest safety margin. Which one?",
+      "url": "https://finnhub.io/api/news?id=f95b873750e4d697093cd95351e69ec8a921a6154cbd54ecf4c142778a0a8721",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "XOM"
+    },
+    {
+      "headline": "Billionaire George Soros\u2019 Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding",
+      "source": "Yahoo",
+      "time": "2026-11-30 21:44 UTC",
+      "summary": "Soros Fund Management made a huge quarter-end bet on a chipmaker in turnaround, then the stock tumbled. Before you copy a billionaire's top pick with your retirement money, check what the filing leaves out.",
+      "url": "https://finnhub.io/api/news?id=eba7b821353a990c09e1ef2c1f3eace6f631c3df8c9aa7f83461ad6d7012cb8f",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "AMZN"
+    },
+    {
+      "headline": "How a 66-Year-Old Widow Can Turn a $700,000 Life Insurance Payout Into Monthly Dividend Income",
+      "source": "Yahoo",
+      "time": "2026-11-30 21:21 UTC",
+      "summary": "A $700,000 check feels huge until it has to last 30 years on one Social Security income. The flashiest payout is rarely the safest, and a smaller monthly check may quietly win the long game.",
+      "url": "https://finnhub.io/api/news?id=0a568701ed60e850af9886190bd767b1fff11adef27560ffb1d19c917a546edd",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "PG"
+    },
+    {
+      "headline": "Medtronic announces FDA approval for Symplicity Spyral\u2122+, renal denervation catheter optimized for radial access for patients with uncontrolled hypertension",
+      "source": "Yahoo",
+      "time": "2026-11-30 21:20 UTC",
+      "summary": "Medtronic plc, a global leader in healthcare technology, today announced that the U.S. Food and Drug Administration (FDA) has approved Symplicity Spyral\u2122+, the first and only renal denervation (RDN) catheter in the U.S. optimized for radial access. The catheter is used with the Medtronic Symplicity ",
+      "url": "https://finnhub.io/api/news?id=906559a377cf020947b0a0b47a4db0f9f2dc07464749eba9a1df9eac204486b4",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "MDT"
+    },
+    {
+      "headline": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
+      "source": "Yahoo",
+      "time": "2026-11-30 21:19 UTC",
+      "summary": "Anthropic (ANT) stock is back above its initial public offering (IPO) price, but that doesn\u2019t necessarily make it a Buy. The stock has had a wild first six sessions of trading. The Claude maker priced the largest IPO in history at $83 a share and opened at $111.50 on November 19. Shares then slipped",
+      "url": "https://finnhub.io/api/news?id=faa1112d015b53980986036df328eeb0871ce6363f8fac7f704f6389bb45426a",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "MSFT"
+    },
+    {
+      "headline": "Summit Midstream Corporation Announces 250 MMcf/d of Incremental Firm Transportation Commitments on Double E Pipeline",
+      "source": "Yahoo",
+      "time": "2026-11-30 21:15 UTC",
+      "summary": "Summit Midstream Corporation (NYSE: SMC) (\"Summit\", \"SMC\" or the \"Company\") announced today that Double E Pipeline, LLC (\"Double E\") has expanded agreements with two existing customers, adding 250 MMcf/d of incremental 10+ year take-or-pay commitments and bringing total contracted firm capacity on t",
+      "url": "https://finnhub.io/api/news?id=c1acec5f70cdf836bc5da1074dc5c2baba92c553a08a8e8faa3173cbb94e19b1",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "XOM"
+    },
+    {
+      "headline": "5 Best Stocks to Buy for 2027 According to Jim Simons\u2019 Renaissance",
+      "source": "Yahoo",
+      "time": "2026-11-30 21:07 UTC",
+      "summary": "Jim Simons proved that a computer could beat Wall Street. A mathematician and former codebreaker, he founded Renaissance Technologies in 1982 and replaced human judgment with models that sift huge data sets for small, repeatable patterns in prices. He staffed the firm with mathematicians, physicists",
+      "url": "https://finnhub.io/api/news?id=de5689bf381802632b6ff13f2b4622666a27de6c0b776582932170d2248f23e4",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "GOOGL"
+    },
+    {
+      "headline": "Sector Update: Tech Stocks Gain Late Afternoon",
+      "source": "Yahoo",
+      "time": "2026-11-30 20:54 UTC",
+      "summary": "Tech stocks advanced late Monday afternoon with the State Street Technology Select Sector SPDR ETF (",
+      "url": "https://finnhub.io/api/news?id=45f891361006d6e44489d9ca568c73fbfdccd2e01ea794838f91b8a6fe52db83",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "GOOGL"
+    },
+    {
+      "headline": "Tesla's Bitcoin holding loses 98% of last quarter's gain",
+      "source": "Yahoo",
+      "time": "2026-11-30 20:50 UTC",
+      "summary": "Bitcoin\u2019s worst month since 2022 has nearly erased the $288 million paper gain Elon Musk\u2019s Tesla booked in the third quarter.",
+      "url": "https://finnhub.io/api/news?id=08d9e71835fbe4a3be1bcfed3d15f75d8d937812eb05947b4e4b1132f367698e",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "TSLA"
+    },
+    {
+      "headline": "Tesla\u2013SpaceX merger premium scenarios: what Tesla holders could gain",
+      "source": "Yahoo",
+      "time": "2026-11-30 20:48 UTC",
+      "summary": "Investing.com -- Tesla Inc (TSLA) and SpaceX (SPCX) have reportedly discussed an all-stock combination that could be agreed by year-end or soon after (WSJ via Investing.com, Nov 29, 2026). Musk himself said in October the deal was \"far from certain\" (Reuters via Investing.com, Oct 22, 2026). Piper S",
+      "url": "https://finnhub.io/api/news?id=52c0a8a27b61d55e6182f2bb27d01a2ad71da87d1a397bdbab55e828bc9c5565",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "TSLA"
+    },
+    {
+      "headline": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+      "source": "Yahoo",
+      "time": "2026-11-30 20:48 UTC",
+      "summary": "NVIDIA's margins are higher than AMD's, while the latter's data center push and much higher forward P/E ratio raise a different question about what you're paying for.",
+      "url": "https://finnhub.io/api/news?id=3621135899ecb0412efed07e0316bacadb5e46b55a4d5f7a16e411ca41c9ba24",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "MSFT"
+    },
+    {
+      "headline": "Wall Street tech stocks suffer worst November in 18 years",
+      "source": "Yahoo",
+      "time": "2026-11-30 20:42 UTC",
+      "summary": "Wall Street tech stocks suffered their worst November since the 2008 financial crisis as fears over the sustainability of the AI boom unsettled investors.",
+      "url": "https://finnhub.io/api/news?id=6886d541850fae4f8b05ec7e2889fa94e888064396e7df3a089f403a90c9e9c3",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "AMZN"
+    },
+    {
+      "headline": "Key earnings reports to watch: AI chips, enterprise software and consumer health",
+      "source": "Yahoo",
+      "time": "2026-11-30 20:37 UTC",
+      "summary": "Investing.com -- The calendar is light on mega-caps but heavy on read-throughs. We get AI infrastructure on Tuesday, enterprise software on Wednesday and a consumer-health check on Thursday. Consensus figures are from the calendar as of Mon, Nov 30, 2026, 3:02 PM EST.",
+      "url": "https://finnhub.io/api/news?id=a72353862067b34032e805a9b6b7efaeedb369afd72f3214abd4a0fbeff299d7",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "KR"
+    },
+    {
+      "headline": "Top 3 Dividend Stocks To Watch In November 2026",
+      "source": "Yahoo",
+      "time": "2026-11-30 20:11 UTC",
+      "summary": "Global markets are wrestling with inflation worries and frequent central bank rate moves, so regular income is back in the spotlight for many investors. Reliable cash payouts can feel like a financial anchor when prices, currencies and headlines keep shifting. This article looks at a small group of ",
+      "url": "https://finnhub.io/api/news?id=1f2adad05d064a993344054d683adfe2b0b81136cc4df7b3aca20fcff00442b9",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "MDT"
+    },
+    {
+      "headline": "Strategy Dropped 39% in November. Can MSTR Stock Get Back to $200 in 2027?",
+      "source": "Yahoo",
+      "time": "2026-11-30 20:11 UTC",
+      "summary": "An index exit, a Bitcoin slump, and $2.8 billion in mechanical selling hit Strategy all at once. Weekly coin purchases keep coming, but the real question is what has to break right before the stock can reclaim its old highs.",
+      "url": "https://finnhub.io/api/news?id=512561f0526538cdf07104afbbb2fba2d3392f2ffd165417aaa26bb91f33114a",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "JPM"
+    },
+    {
+      "headline": "3 ETFs That Give You Mitsubishi UFJ In Very Different Ways",
+      "source": "Yahoo",
+      "time": "2026-11-30 20:10 UTC",
+      "summary": "Owning Mitsubishi UFJ Financial Group directly means your money rides on its specific issues alone. Simply Wall St flags that it has a low allowance for bad loans at 93%, and its earnings are closely tied to how interest rates and hedging affect future lending income. Holding Mitsubishi UFJ Financia",
+      "url": "https://finnhub.io/api/news?id=8926df333a1e103c26d94e6327d2017e7810700e82d3933b2dff60a2f56f185e",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "META"
+    },
+    {
+      "headline": "3 AI Stocks Retail Investors May Watch If SpaceX And Tesla Merge",
+      "source": "Yahoo",
+      "time": "2026-11-30 20:09 UTC",
+      "summary": "A potential all stock merger between SpaceX and Tesla, creating a roughly $3.5t AI focused giant, has suddenly pulled the AI trade into a much bigger story about power, control and index concentration. This kind of shake up can reward investors who position early and punish those who ignore it. This",
+      "url": "https://finnhub.io/api/news?id=2d4a764b1338486153f1a3b4e38e187b9de67d142c151ef15fca6855313312c6",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "AAPL"
+    },
+    {
+      "headline": "Dietary Supplements Market to Reach $327.1 Billion by 2031, Growing at 8.7% CAGR: Wissen Research",
+      "source": "Yahoo",
+      "time": "2026-11-30 20:02 UTC",
+      "summary": "Dietary Supplements Market to Reach $327.1 Billion by 2031, Growing at 8.7% CAGR: Wissen Research",
+      "url": "https://finnhub.io/api/news?id=e2a1343edc95e7957578cb57a7346518f64e2dc3e8254e98008d757de6a7ba60",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "PG"
+    },
+    {
+      "headline": "Where Is ExxonMobil's Next Growth Coming From?",
+      "source": "Yahoo",
+      "time": "2026-11-30 19:47 UTC",
+      "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+      "url": "https://finnhub.io/api/news?id=ff8fd6283e0dc43e89ffce0fa794cccb1720f9ad46b97a1b0c3e9efa4c1ce613",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "COP"
+    },
+    {
+      "headline": "Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test \u2014 and Amazon blocked it entirely",
+      "source": "Yahoo",
+      "time": "2026-11-30 19:45 UTC",
+      "summary": "Reuters tested Meta's AI shopping agent Muse with a $200 holiday budget and a deadline. Only two of the five gifts it suggested arrived on time.",
+      "url": "https://finnhub.io/api/news?id=5197e90e9b61351d572aa3ae1a59c9048e3cabd5fd04eb43bcfc239f09335df4",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "META"
+    },
+    {
+      "headline": "Should Buy Rating Require Action From Coinbase (COIN) Investors?",
+      "source": "Yahoo",
+      "time": "2026-11-30 19:08 UTC",
+      "summary": "Wirex announced it has rolled out tokenized versions of major US equities on Coinbase issued infrastructure, built on the Base network and backed 1:1 by underlying shares. This makes Apple, Amazon, Microsoft and other stocks available to users globally around the clock. This move extends Coinbase Gl",
+      "url": "https://finnhub.io/api/news?id=02327277448933c8ba1c7199dc3ed5202885fef084019ffc21062dfc3b396952",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "AAPL"
+    },
+    {
+      "headline": "JPMorgan Names ASML Its Top European Chip Stock",
+      "source": "Yahoo",
+      "time": "2026-11-30 18:27 UTC",
+      "summary": "ASML Stock Has Taken a Beating. JPMorgan Says Chip Demand Could Fuel Its Comeback",
+      "url": "https://finnhub.io/api/news?id=bde98cfcefc2138a59677eee393d8aec04a0c5449bd9db4a01a1ab5dc3e54a34",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "JPM"
+    },
+    {
+      "headline": "Abercrombie, Walmart, and Other Black Friday Winners",
+      "source": "Yahoo",
+      "time": "2026-11-30 18:21 UTC",
+      "summary": "Black Friday spending rose online and in stores. Analysts saw strong traffic at Abercrombie, while deep discounts weighed on the outlook for athletic brands.",
+      "url": "https://finnhub.io/api/news?id=191a95f7106b1c84054c949396f44f9023394073eec452ae31d310c7eac21612",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "TGT"
+    },
+    {
+      "headline": "Target Is Up 83% This Year but Still Down Over 17% in Five Years. Is the Turnaround Real?",
+      "source": "Yahoo",
+      "time": "2026-11-30 18:03 UTC",
+      "summary": "Target's blowout quarter sent the stock soaring, yet one-time tariff refunds padded the profits and apparel still stumbles. Before you trust the rally, see what separates durable growth from a temporary boost and where Walmart and Costco fit in.",
+      "url": "https://finnhub.io/api/news?id=b3ee50365fa719cffc6098a921ddbc2bf33603ca3eea78d0ff20198c63c049cc",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "TGT"
+    },
+    {
+      "headline": "LUV Offers Promotional Companion Pass Through Black Friday Deal",
+      "source": "Yahoo",
+      "time": "2026-11-30 16:44 UTC",
+      "summary": "Southwest Airlines rolls out a Black Friday Companion Pass promotion and credit card rewards to boost holiday bookings and strengthen customer loyalty.",
+      "url": "https://finnhub.io/api/news?id=552c96ceb1467686939e39b08dc7cc27b62769bbe32ed11e0e8ee991eb6e15f5",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "LUV"
+    },
+    {
+      "headline": "4 Rock-Solid Energy Dividend Stocks Built to Fund Your Retirement",
+      "source": "Yahoo",
+      "time": "2026-11-30 16:17 UTC",
+      "summary": "Oil can swing wildly, but your paycheck shouldn't. Two supermajors and two pipeline operators pass a stricter test than yield, and one of them carries a tax catch that could trip up your IRA.",
+      "url": "https://finnhub.io/api/news?id=3f368ca68e1acfdd0da610dfd838e684ea2ef9e564ebf2e901d5cd1579c28cfe",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "WMB"
+    },
+    {
+      "headline": "3 High-Yield Energy Stocks With the Cash Flow to Keep Raising Dividends",
+      "source": "Yahoo",
+      "time": "2026-11-30 16:17 UTC",
+      "summary": "Refiners are printing cash after a margin surge, yet the best income picks in energy yield under 6% and some of the cheapest-looking payouts are hiding in plain sight. Which three dividends can survive the next oil downturn?",
+      "url": "https://finnhub.io/api/news?id=756de1b7a6b3df65cc7e4c5cb9054af8b2f10a43924b7955c20467889f83160d",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "PSX"
+    },
+    {
+      "headline": "Wonder is not shopping Grubhub after all, report says",
+      "source": "Yahoo",
+      "time": "2026-11-30 16:12 UTC",
+      "summary": "The company held talks with Amazon and Walmart but is no longer pursuing a sale, according to The Information.",
+      "url": "https://finnhub.io/api/news?id=16b366180198810a0f56bf991e1dac9a1b8e103cc6b93a770cca31e966a26e7f",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "KR"
+    }
+  ]
+}
