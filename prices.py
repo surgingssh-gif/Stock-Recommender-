@@ -50,3 +50,17 @@ def get_daily_swing(ticker, sessions=20):
 def get_daily_swings(tickers):
     """Returns a dict like {"XOM": 1.4, "IONQ": 4.1, "BADTICKER": None}."""
     return {ticker: get_daily_swing(ticker) for ticker in dict.fromkeys(tickers)}
+
+
+def typical_daily_swing(tickers):
+    """
+    How much a typical one of these stocks moves in a day: the middle value
+    (median) of their daily swings. None if Yahoo has too few of them.
+    Used to judge what counts as "jumpy" today: when the whole market is
+    swinging, ordinary stocks swing more too.
+    """
+    swings = sorted(s for s in get_daily_swings(tickers).values() if s is not None)
+    if len(swings) < 10:
+        return None
+    middle = len(swings) // 2
+    return swings[middle] if len(swings) % 2 else round((swings[middle - 1] + swings[middle]) / 2, 2)

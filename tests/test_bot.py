@@ -85,7 +85,7 @@ def _run_main(monkeypatch, tmp_path, *, news=None, analysis=None, company_news=(
     calls = {}
 
     def fake_analysis(headlines, _key, _watchlist=None, track_record=None, market_data=None, recent_picks=None,
-                      blocked=None, avoid_top_theme=None, recently_removed=None):
+                      blocked=None, avoid_top_theme=None, recently_removed=None, max_swing=3.0):
         calls.update(headlines=headlines, track_record=track_record, market_data=market_data, recent_picks=recent_picks)
         if isinstance(analysis, Exception):
             raise analysis
@@ -104,6 +104,7 @@ def _run_main(monkeypatch, tmp_path, *, news=None, analysis=None, company_news=(
     monkeypatch.setattr(main, "analyze_headlines", fake_analysis)
     monkeypatch.setattr(main, "get_prices", lambda tickers: {"XOM": 110.5, "DAL": None})
     monkeypatch.setattr(main, "get_daily_swings", lambda tickers: {})
+    monkeypatch.setattr(main, "typical_daily_swing", lambda tickers: 1.5)
     monkeypatch.setattr(main, "send_to_discord", lambda url, text: sent.append(text))
     main.main()
     return sent
@@ -944,8 +945,9 @@ def test_claude_hears_what_the_rules_removed_lately(monkeypatch, tmp_path):
             block = type("Block", (), {"type": "text", "text": json.dumps(reply)})
             return type("Response", (), {"stop_reason": "end_turn", "content": [block]})
     monkeypatch.setattr(analyzer.anthropic, "Anthropic", FakeClient)
-    analyzer.analyze_headlines(FAKE_HEADLINES, "key", avoid_top_theme="Oil & energy", recently_removed=removed)
+    analyzer.analyze_headlines(FAKE_HEADLINES, "key", avoid_top_theme="Oil & energy", recently_removed=removed, max_swing=4.0)
     message = sent["messages"][0]["content"]
+    assert "Today's jumpiness limit: 4.0% a day." in message
     assert "Recently removed by the rules (don't suggest these): LUV (too jumpy (usually moves 3.1% a day)), SPR (" in message
     assert 'Your #1 idea was a "Oil & energy" idea on each of the last two days' in message
 
@@ -1031,3 +1033,43 @@ def test_bot_is_ranked_against_many_random_draws(monkeypatch):
     middle = build_dashboard.beats_random_draws(bot(5.0), days, histories, opens)   # beats the 0% and -10% draws
     assert 78 < middle < 89
     assert build_dashboard.beats_random_draws([], days, histories, opens) is None
+
+
+def test_recap_after_midnight_still_covers_the_last_trading_day():
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    from recap import day_to_recap
+
+    ny = ZoneInfo("America/New_York")
+    trading_days = ["2026-11-20", "2026-11-23", "2026-11-24"]   # Fri, Mon, Tue (prices so far)
+    # GitHub started Monday's recap at 12:17 AM Tuesday: it's still Monday's recap.
+    assert day_to_recap(trading_days[:2], datetime(2026, 11, 24, 0, 17, tzinfo=ny)) == "2026-11-23"
+    # During the trading day, today's close isn't in yet, so it's the day before.
+    assert day_to_recap(trading_days, datetime(2026, 11, 24, 15, 0, tzinfo=ny)) == "2026-11-23"
+    assert day_to_recap(trading_days, datetime(2026, 11, 24, 17, 5, tzinfo=ny)) == "2026-11-24"
+    # A Saturday morning run recaps Friday.
+    assert day_to_recap(trading_days[:1], datetime(2026, 11, 21, 6, 0, tzinfo=ny)) == "2026-11-20"
+    assert day_to_recap([], datetime(2026, 11, 24, 17, 5, tzinfo=ny)) is None
+
+
+def test_jumpiness_limit_follows_the_market(monkeypatch):
+    from analyzer import apply_rules, jumpy_limit
+    import prices
+
+    assert jumpy_limit(1.5) == 3.0     # calm market (October 2026): twice a typical big company = 3%
+    assert jumpy_limit(1.99) == 4.0    # a swinging market (late November): the limit rises with it
+    assert jumpy_limit(0.9) == 3.0     # never below 3%
+    assert jumpy_limit(None) == 3.0    # Yahoo couldn't say: the plain 3%
+
+    answer = {"market_mood": "m", "watchlist_notes": [], "picks": [],
+              "top_buys": [_idea("BBY", "Consumer & retail"), _idea("MRVL", "AI & tech")], "backups": []}
+    swings = {"BBY": 3.2, "MRVL": 8.9}
+    assert [b["ticker"] for b in apply_rules(answer, swings=swings)["top_buys"]] == []          # 3% limit: both out
+    assert [b["ticker"] for b in apply_rules(answer, swings=swings, max_swing=4.0)["top_buys"]] == ["BBY"]
+
+    # A typical big company's swing is the middle value of the group.
+    group = dict(zip([f"T{i}" for i in range(12)], [1.0, 2.0, 3.0, None] + [1.5] * 8))
+    monkeypatch.setattr(prices, "get_daily_swings", lambda tickers: group)
+    assert prices.typical_daily_swing(list(group)) == 1.5
+    monkeypatch.setattr(prices, "get_daily_swings", lambda tickers: {"A": 1.0, "B": None})
+    assert prices.typical_daily_swing(["A", "B"]) is None    # too few to tell
