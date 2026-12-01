@@ -18,7 +18,7 @@ It only reads picks_log.csv and prices; it never changes the log.
 import json
 import os
 import sys
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
 import yfinance as yf
@@ -165,6 +165,23 @@ def build_recap(date_str, today_picks, top_tickers, week_picks=None, dashboard=N
     return "\n".join(lines)
 
 
+# US markets close at 4:00 PM New York time; Yahoo has the closing prices a
+# few minutes later.
+CLOSING_PRICES_BY = time(16, 15)
+
+
+def day_to_recap(trading_days, now):
+    """
+    The latest trading day whose closing prices are in ("YYYY-MM-DD"), or
+    None. `now` is the current New York time. GitHub sometimes starts the
+    recap hours late, even after midnight, so today's date isn't enough: a
+    run at 1 AM on Tuesday should still recap Monday.
+    """
+    today = now.date().isoformat()
+    finished = [d for d in trading_days if d < today or (d == today and now.time() >= CLOSING_PRICES_BY)]
+    return max(finished) if finished else None
+
+
 SENT_FILE = os.path.join("data", "recaps_sent.json")
 
 
@@ -189,14 +206,24 @@ def main():
     load_dotenv()
     webhook_url = os.getenv("DISCORD_WEBHOOK_URL")
 
-    today = datetime.now(ZoneInfo("America/New_York")).date()
+    # The S&P 500 (SPY) is what every call is compared with, and its trading
+    # days show when each pick could first be bought.
+    spy = get_sessions("SPY")
+    trading_days = [s[0] for s in spy]
+
     # An earlier day can be chosen with --date or the RECAP_DATE setting.
+    # Otherwise it's the latest trading day that has closing prices.
     chosen = os.getenv("RECAP_DATE")
     if "--date" in sys.argv:
         chosen = sys.argv[sys.argv.index("--date") + 1]
     if chosen:
-        today = date.fromisoformat(chosen.strip())
-    date_str = today.isoformat()
+        date_str = date.fromisoformat(chosen.strip()).isoformat()
+    else:
+        date_str = day_to_recap(trading_days, datetime.now(ZoneInfo("America/New_York")))
+        if not date_str:
+            print("Yahoo has no closing prices yet; no recap sent.")
+            return
+    today = date.fromisoformat(date_str)
     # The workflow has several start times (GitHub runs them late); only the
     # first one that runs sends the recap. A manual run (--force) always does.
     if not dry_run and not chosen and "--force" not in sys.argv and date_str in load_sent():
@@ -205,10 +232,6 @@ def main():
     days = read_days()
     picks = latest_run_only(read_picks(), days)
 
-    # The S&P 500 (SPY) is what every call is compared with, and its trading
-    # days show when each pick could first be bought.
-    spy = get_sessions("SPY")
-    trading_days = [s[0] for s in spy]
     if date_str not in trading_days:
         # Market holiday, or Yahoo hasn't got today's prices yet.
         print(f"No prices for {date_str} (market closed?); no recap sent.")

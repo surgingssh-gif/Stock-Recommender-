@@ -27,17 +27,17 @@ from zoneinfo import ZoneInfo
 
 from dotenv import load_dotenv
 
-from analyzer import add_price_levels, analyze_headlines, apply_rules
+from analyzer import add_price_levels, analyze_headlines, apply_rules, jumpy_limit
 from discord_notify import build_message, send_to_discord
 from build_dashboard import latest_run_only, read_days, read_picks
 from logos import update_logos
 from market_data import format_market_data, get_market_backdrop, get_market_movers, get_premarket_moves
 from news import fetch_company_news, fetch_headlines
 from picks_log import DAYS_DIR, log_picks, save_day_details
-from prices import get_daily_swings, get_prices
+from prices import get_daily_swings, get_prices, typical_daily_swing
 from track_record import (build_track_record, load_dashboard_data, recent_picks_text, recent_tickers,
                           recently_removed, repeated_top_theme)
-from watchlist import FUNDS, WATCHLIST
+from watchlist import FUNDS, RANDOM_UNIVERSE, WATCHLIST
 
 # Company news is fetched for the market-watch companies plus any stock
 # picked in the last few days.
@@ -165,6 +165,16 @@ def main():
     except Exception:
         recent, blocked, avoid_top_theme, removed_lately = None, [], None, {}
 
+    # Today's jumpiness limit: twice what a typical big company moves in a day
+    # (never below 3%). If Yahoo can't say, the plain 3% is used.
+    max_swing = jumpy_limit(None)
+    if headlines:
+        try:
+            max_swing = jumpy_limit(typical_daily_swing(RANDOM_UNIVERSE))
+        except Exception:
+            pass
+        print(f"Jumpiness limit today: {max_swing:.1f}% a day.")
+
     # --- Step 2: Claude analysis --------------------------------------------
     analysis = None
     if headlines:
@@ -173,7 +183,7 @@ def main():
         else:
             try:
                 analysis = analyze_headlines(headlines, anthropic_key, WATCHLIST, track_record, market_text,
-                                             recent, blocked, avoid_top_theme, removed_lately)
+                                             recent, blocked, avoid_top_theme, removed_lately, max_swing)
                 print(f"Claude suggested {len(analysis['picks'])} picks, {len(analysis.get('top_buys', []))} top ideas "
                       f"and {len(analysis.get('backups', []))} backups.")
             except Exception as e:
@@ -189,7 +199,7 @@ def main():
             swings = get_daily_swings([i["ticker"] for i in ideas])
         except Exception:
             swings = {}
-        analysis = apply_rules(analysis, blocked, swings, avoid_top_theme)
+        analysis = apply_rules(analysis, blocked, swings, avoid_top_theme, max_swing)
         for ticker, why in analysis["dropped"].items():
             print(f"Removed {ticker}: {why}")
 

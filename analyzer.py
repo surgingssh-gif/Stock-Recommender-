@@ -63,10 +63,12 @@ refiner after a refiner, another tanker after a tanker) is the same bet \
 again, so avoid that too.
 - A fresh #1: if you're told your #1 idea came from the same theme on each of \
 the last two days, today's #1 must come from a different theme.
-- Avoid very jumpy stocks: ones that usually move more than 3% in a day, \
-like speculative small-cap tech, quantum computing, space, meme or tiny \
-biotech stocks. They have caused your biggest losses, and the code removes \
-any stock that usually moves more than 3% a day.
+- Avoid very jumpy stocks: ones that usually move much more in a day than a \
+typical big company, like speculative small-cap tech, quantum computing, \
+space, meme or tiny biotech stocks. They have caused your biggest losses. \
+You'll be told today's "jumpiness limit" (twice a typical big company's \
+daily move, and never below 3%); the code removes any stock that usually \
+moves more than that.
 - You'll also get a "market watch" list of tickers. For each one, write a \
 single short, plain-English sentence in "watchlist_notes" about what today's \
 headlines mean for it. If none of the headlines are relevant to it, say \
@@ -236,7 +238,8 @@ def _format_headlines(headlines):
 
 
 def analyze_headlines(headlines, api_key, watchlist=None, track_record=None, market_data=None,
-                      recent_picks=None, blocked=None, avoid_top_theme=None, recently_removed=None):
+                      recent_picks=None, blocked=None, avoid_top_theme=None, recently_removed=None,
+                      max_swing=None):
     """
     Returns Claude's answer as a dict: {"market_mood": "...", "picks": [
     {ticker, company, direction, confidence, reason, sources}, ... ]}
@@ -253,6 +256,7 @@ def analyze_headlines(headlines, api_key, watchlist=None, track_record=None, mar
     blocked         - tickers that may not be picked today (recent picks)
     avoid_top_theme - a theme today's #1 idea shouldn't come from (optional)
     recently_removed - {ticker: why} for stocks the rules removed lately (optional)
+    max_swing       - today's jumpiness limit in % a day (see jumpy_limit; default 3)
 
     Raises an exception if Claude can't be reached or declines to answer,
     so the caller can report it.
@@ -279,6 +283,8 @@ def analyze_headlines(headlines, api_key, watchlist=None, track_record=None, mar
     if avoid_top_theme:
         user_message += (f"\n\nYour #1 idea was a \"{avoid_top_theme}\" idea on each of the last two days: "
                          "today's #1 idea must come from a different theme.")
+    user_message += (f"\n\nToday's jumpiness limit: {max_swing or MAX_DAILY_SWING:.1f}% a day. Any stock that usually "
+                     "moves more than that in a day will be removed, so don't suggest one.")
     if recently_removed:
         user_message += ("\n\nRecently removed by the rules (don't suggest these): "
                          + ", ".join(f"{t} ({why})" for t, why in sorted(recently_removed.items())))
@@ -382,17 +388,29 @@ def add_price_levels(picks, prices):
 
 
 # The house rules (see apply_rules): skip stocks that usually move more than
-# this many percent in a day.
+# twice as much in a day as a typical big company, and never let that limit
+# drop below 3%. (In calm markets, like October 2026, twice a typical big
+# company is about 3%; when the whole market swings, the limit rises with it,
+# so ordinary stocks aren't thrown out.)
 MAX_DAILY_SWING = 3.0
+JUMPY_MULTIPLE = 2
 
 
-def apply_rules(result, blocked=(), swings=None, avoid_top_theme=None):
+def jumpy_limit(typical_swing):
+    """Today's limit in % a day, from a typical big company's daily swing (or 3% if unknown)."""
+    if not typical_swing:
+        return MAX_DAILY_SWING
+    return max(MAX_DAILY_SWING, round(JUMPY_MULTIPLE * typical_swing, 1))
+
+
+def apply_rules(result, blocked=(), swings=None, avoid_top_theme=None, max_swing=MAX_DAILY_SWING):
     """
     The bot's house rules, applied to Claude's answer. Claude is told about
     them too; this makes sure they're followed.
       1. No repeats: no ticker picked in the last few days (`blocked`).
-      2. No jumpy stocks: none that usually move more than 3% a day
-         (`swings` is {ticker: typical daily move in %} from prices.py).
+      2. No jumpy stocks: none that usually move more than `max_swing` % a
+         day (see jumpy_limit; `swings` is {ticker: typical daily move in %}
+         from prices.py).
          A stock Yahoo has no recent prices for (`None`) is removed too: it
          probably doesn't trade anymore (e.g. it was bought out), so it
          couldn't be bought or scored.
@@ -411,7 +429,7 @@ def apply_rules(result, blocked=(), swings=None, avoid_top_theme=None):
     for ticker, swing in swings.items():
         if swing is None and yahoo_working:
             reasons.setdefault(ticker, "no recent prices, so it may no longer trade")
-        elif swing is not None and swing > MAX_DAILY_SWING:
+        elif swing is not None and swing > max_swing:
             reasons.setdefault(ticker, f"too jumpy (usually moves {swing:.1f}% a day)")
 
     # Every idea Claude gave (backups too), to report what was removed, and

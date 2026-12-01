@@ -189,8 +189,10 @@ working. After Claude answers, the code also enforces a few **house rules**
 (see `apply_rules` in `analyzer.py`):
 
 - **No repeats:** no stock picked in the last 3 run-days.
-- **No very jumpy stocks:** none that usually move more than 3% a day (like
-  speculative quantum or space stocks), which caused the bot's biggest losses.
+- **No very jumpy stocks:** none that usually move more than twice as much in a
+  day as a typical big company (never less than 3%), like speculative quantum or
+  space stocks, which caused the bot's biggest losses. In a calm market that's
+  about 3% a day; when the whole market swings, the limit rises with it.
 - **A fresh #1:** if the #1 idea came from the same theme two days running, the
   next day's #1 comes from a different one.
 - **Only stocks that still trade:** a stock Yahoo has no recent prices for (for
@@ -249,7 +251,8 @@ earnings dates and Fed meetings. The sector list and Fed dates live in `watchlis
 Add next year's Fed dates there each December.
 
 **Evening recap:** every weekday at about 5:15 PM New York time (4:15 PM in winter),
-a second automatic run posts how the ideas you could have bought at that morning's
+a second automatic run (or, if GitHub starts it late, the next one after midnight)
+posts how the ideas you could have bought at that morning's
 opening bell actually moved (a pick made after 9:30 AM is recapped the next evening,
 since that's when it could first be bought) and refreshes the dashboard with
 closing prices. On Fridays it adds a week-in-review report card.
