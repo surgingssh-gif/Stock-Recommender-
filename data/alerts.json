@@ -269,5 +269,38 @@
     "sign": -1
   },
   "2026-10-22:XOM:stop": true,
-  "2026-11-06:GIS:stop": true
+  "2026-11-06:GIS:stop": true,
+  "2026-11-26:OKE": {
+    "level": 1,
+    "sign": 1
+  },
+  "2026-11-26:OKE:target": true,
+  "2026-11-26:WMB": {
+    "level": 2,
+    "sign": 1
+  },
+  "2026-11-26:WMB:target": true,
+  "2026-11-27:BAH": {
+    "level": 2,
+    "sign": 1
+  },
+  "2026-11-27:BAH:target": true,
+  "2026-11-27:VLO": {
+    "level": 1,
+    "sign": 1
+  },
+  "2026-11-27:VLO:target": true,
+  "2026-11-30:CTAS:stop": true,
+  "2026-11-30:TRGP": {
+    "level": 1,
+    "sign": 1
+  },
+  "2026-12-02:RIG": {
+    "level": 1,
+    "sign": -1
+  },
+  "2026-12-03:UNF": {
+    "level": 1,
+    "sign": -1
+  }
 }
