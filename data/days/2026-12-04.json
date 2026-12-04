@@ -1,0 +1,1063 @@
+{
+  "date": "2026-12-04",
+  "picked_at": "2026-12-04T18:56:16Z",
+  "market_mood": "A shockingly weak November jobs report pushed yields and the dollar around while AI names sold off again on Nvidia's Washington grilling and OpenAI revenue worries; oil keeps sliding despite Middle East disruptions, and cyber breaches are back in the headlines.",
+  "self_check": "My high-confidence calls have been bad (2 of 14) while low-confidence ones did best, so I am keeping confidence modest, and since oil and rate-themed calls have lagged I am sizing those as low-conviction ideas.",
+  "picks": [
+    {
+      "ticker": "ACN",
+      "company": "Accenture",
+      "direction": "bullish",
+      "confidence": "medium",
+      "reason": "Accenture jumped on its AI joint venture with India's Jio, and IBM and Booz Allen moved with it \u2014 the market is rediscovering AI services firms as a safer way to play AI while chip names sell off.",
+      "sources": [
+        86,
+        87,
+        72
+      ],
+      "theme": "AI & tech",
+      "target_pct": 7,
+      "stop_pct": 5,
+      "target_price": 276.08,
+      "stop_price": 245.12
+    },
+    {
+      "ticker": "CHKP",
+      "company": "Check Point Software",
+      "direction": "bullish",
+      "confidence": "low",
+      "reason": "A 14-million-customer Woolworths breach and Iran-linked hackers stealing US inmate data keep cyber spending in focus, and cybersecurity was one of the few strong groups this week.",
+      "sources": [
+        41,
+        30,
+        78
+      ],
+      "theme": "Other",
+      "target_pct": 6,
+      "stop_pct": 4,
+      "target_price": 191.08,
+      "stop_price": 173.05
+    },
+    {
+      "ticker": "VZ",
+      "company": "Verizon",
+      "direction": "bullish",
+      "confidence": "low",
+      "reason": "With AI trades selling off and weak jobs data pointing to Fed cuts, high-yield defensives are the classic rotation destination, and Verizon is named among the big yielders still raising payouts.",
+      "sources": [
+        72,
+        76,
+        20
+      ],
+      "theme": "Interest rates & the Fed",
+      "target_pct": 5,
+      "stop_pct": 4,
+      "target_price": 50.7,
+      "stop_price": 46.36
+    },
+    {
+      "ticker": "COP",
+      "company": "ConocoPhillips",
+      "direction": "bearish",
+      "confidence": "low",
+      "reason": "Oil keeps falling even with Middle East supply disruptions as US inventories build, and forecasts point to $60 crude in 2027 on record supply \u2014 pressure that should grind on pure-play producers.",
+      "sources": [
+        16,
+        22,
+        89
+      ],
+      "theme": "Oil & energy",
+      "target_pct": 6,
+      "stop_pct": 5,
+      "target_price": 129.11,
+      "stop_price": 144.22
+    },
+    {
+      "ticker": "GD",
+      "company": "General Dynamics",
+      "direction": "bullish",
+      "confidence": "low",
+      "reason": "Defense demand headlines keep coming \u2014 a growing battlefield management market and fresh Navy/submarine work for peers \u2014 while Europe seeks cheaper strike weapons.",
+      "sources": [
+        85,
+        82,
+        70
+      ],
+      "theme": "Geopolitics",
+      "target_pct": 5,
+      "stop_pct": 4,
+      "target_price": 396.19,
+      "stop_price": 362.23
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "ticker": "SPY",
+      "note": "Fell 1.4% as AI-related selling offset hopes that the weak jobs report locks in a Fed cut next week."
+    },
+    {
+      "ticker": "QQQ",
+      "note": "Nasdaq gave back weekly gains on Nvidia and OpenAI revenue-slowdown reports, so tech leadership is shaky."
+    },
+    {
+      "ticker": "DIA",
+      "note": "Holding up better than the Nasdaq as money rotates toward defensive, dividend-paying names."
+    },
+    {
+      "ticker": "AAPL",
+      "note": "No major company news; it is being used as a defensive mega-cap as AI trades wobble."
+    },
+    {
+      "ticker": "MSFT",
+      "note": "Caught in the AI pullback on OpenAI revenue slowdown chatter rather than any company-specific news."
+    },
+    {
+      "ticker": "NVDA",
+      "note": "Down 7.6% with political pressure continuing \u2014 Commerce Secretary Lutnick testifies Dec. 17, keeping headline risk alive."
+    },
+    {
+      "ticker": "AMZN",
+      "note": "More job cuts (Goodreads, Kindle teams) show cost discipline, while commentary says big money is rotating into it from search."
+    },
+    {
+      "ticker": "GOOGL",
+      "note": "Several commentary pieces argue the cloud business is undervalued, but no hard news today."
+    },
+    {
+      "ticker": "META",
+      "note": "Only long-range valuation commentary today; no fresh catalyst."
+    },
+    {
+      "ticker": "TSLA",
+      "note": "Chair says no SpaceX merger agreement yet, cooling the deal chatter; Musk touts 1.7M paid FSD users and AI5 chip in Q2 2027."
+    },
+    {
+      "ticker": "JPM",
+      "note": "Minor news on selling a Paris office to Barclays; financials were the weakest sector last week."
+    },
+    {
+      "ticker": "XOM",
+      "note": "Oil keeps sliding on rising US inventories and 2027 oversupply talk, a headwind for producers."
+    },
+    {
+      "ticker": "GLD",
+      "note": "Gold heads for a second weekly gain as weak jobs data eases rate worries."
+    },
+    {
+      "ticker": "TLT",
+      "note": "Treasury yields drifted lower into the jobs data ahead of next week's Fed decision, a mild positive."
+    }
+  ],
+  "top_buys": [
+    {
+      "ticker": "ACN",
+      "company": "Accenture",
+      "direction": "bullish",
+      "confidence": "medium",
+      "pitch": "AI services is becoming the safer way to own AI as chip stocks wobble.",
+      "why": "Accenture rose 6% after announcing an AI joint venture with India's Jio, and IBM and Booz Allen rallied alongside it, suggesting a broader re-rating of AI implementation firms. With Nvidia and AI infrastructure names under political and revenue-doubt pressure, money is looking for AI exposure with steadier earnings. Accenture is far less volatile than the AI hardware complex and has a December earnings report as a near-term catalyst.",
+      "risks": "If enterprise IT budgets slow or Accenture's bookings disappoint at earnings, the stock can fall hard; a one-day jump can also fade fast.",
+      "watch": "Accenture's quarterly results and bookings commentary in mid-December.",
+      "sources": [
+        86,
+        87,
+        72
+      ],
+      "theme": "AI & tech",
+      "target_pct": 7,
+      "stop_pct": 5
+    },
+    {
+      "ticker": "CHKP",
+      "company": "Check Point Software",
+      "direction": "bullish",
+      "confidence": "low",
+      "pitch": "Fresh mega-breaches keep cyber budgets growing while the group already shows relative strength.",
+      "why": "Woolworths disclosed a breach exposing 14 million customers, and Reuters reported Iran-linked hackers stole US inmate data and sent bomb threats to jails. Market reviews noted cybersecurity was strong even as the Nasdaq slipped. Check Point is one of the calmer, profitable names in the group, so it offers the theme without the wild swings of high-growth peers.",
+      "risks": "Check Point grows slowly and can lag when investors prefer faster-growing security names; the breach headlines are overseas and may not shift US spending.",
+      "watch": "Whether cybersecurity stocks keep outperforming next week and any new large breach disclosures.",
+      "sources": [
+        41,
+        30,
+        78
+      ],
+      "theme": "Other",
+      "target_pct": 6,
+      "stop_pct": 4
+    },
+    {
+      "ticker": "VZ",
+      "company": "Verizon",
+      "direction": "bullish",
+      "confidence": "low",
+      "pitch": "A boring high-yielder benefits if the AI rotation and rate cuts continue.",
+      "why": "The November jobs report was shockingly weak, easing rate worries ahead of next week's Fed decision, and commentary is pointing investors toward defensive dividend payers during AI sell-offs. Verizon is specifically named among the big yielders that keep raising payouts. It moves far less than the market on a typical day, so it can hold up if tech keeps sliding.",
+      "risks": "If long-term yields stay above 5%, bond-proxy stocks stay pressured, and Verizon's subscriber competition remains brutal.",
+      "watch": "The Fed's December 2026 decision and the direction of the 10-year Treasury yield.",
+      "sources": [
+        72,
+        76,
+        37
+      ],
+      "theme": "Interest rates & the Fed",
+      "target_pct": 5,
+      "stop_pct": 4
+    },
+    {
+      "ticker": "COP",
+      "company": "ConocoPhillips",
+      "direction": "bearish",
+      "confidence": "low",
+      "pitch": "Crude is falling even with attacks on Gulf energy facilities \u2014 that says supply is winning.",
+      "why": "Oil extended its decline as US inventories build, and forecasters now see $60 crude in 2027 given record US production, OPEC increases and new South American supply. When prices fall despite active geopolitical disruptions, the market is telling you the oversupply story dominates. Pure-play producers like ConocoPhillips see cash flow squeezed first.",
+      "risks": "Energy was one of the stronger sectors last week, and any real supply outage from Iran-linked shipping attacks could spike crude and this trade.",
+      "watch": "Weekly US inventory data and OPEC+ output signals.",
+      "sources": [
+        16,
+        22,
+        89
+      ],
+      "theme": "Oil & energy",
+      "target_pct": 6,
+      "stop_pct": 5
+    },
+    {
+      "ticker": "GD",
+      "company": "General Dynamics",
+      "direction": "bullish",
+      "confidence": "low",
+      "pitch": "Steady defense demand keeps showing up in contracts and market forecasts.",
+      "why": "A new industry report pegs battlefield management systems as a $15 billion market with General Dynamics as a key player, while Lockheed landed fresh Navy submarine modernization work and is building cheaper strike weapons for Europe. Geopolitical flashpoints from Lebanon to Russia keep budgets supported. Defense stocks are also lower-beta ballast in a falling, AI-dominated market.",
+      "risks": "A US government shutdown could delay contract awards, and defense shares have already run on geopolitical headlines.",
+      "watch": "Whether the Senate seals a funding deal before the shutdown deadline.",
+      "sources": [
+        85,
+        82,
+        70
+      ],
+      "theme": "Geopolitics",
+      "target_pct": 5,
+      "stop_pct": 4
+    }
+  ],
+  "summary": {
+    "big_story": "A very weak November jobs report met another AI-led selloff, with Nvidia down sharply on Washington pressure and OpenAI revenue worries.",
+    "top_pick": "Accenture, as investors rotate from AI hardware into AI services firms after its Jio AI venture lifted the whole consulting group.",
+    "watch": "Next week's Fed decision and whether senators seal a deal to avoid a government shutdown before the holiday travel season."
+  },
+  "dropped": {
+    "NEM": "too jumpy (usually moves 3.6% a day)"
+  },
+  "headlines": [
+    {
+      "headline": "Government shutdown threat could derail holiday travel",
+      "source": "CNBC",
+      "time": "2026-12-04 18:37 UTC",
+      "summary": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108558471-1795534994205-gettyimages-2306153007-THANKSGIVING_TRAVEL.jpeg?v=1795535042&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Where Jim Cramer stands on Nvidia after another brutal week",
+      "source": "CNBC",
+      "time": "2026-12-04 18:09 UTC",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/where-jim-cramer-stands-on-nvidia-after-another-brutal-week.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564291-1796353973391-gettyimages-2307458941-AFP_D9EN4HT.jpeg?v=1796387745&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "How cryptography guards what matters most: Visualization",
+      "source": "CNBC",
+      "time": "2026-12-04 17:38 UTC",
+      "summary": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
+      "url": "https://www.cnbc.com/cryptography-explainer/",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564766-1796404164716-image.png?v=1796404211&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Vanguard developing target-date fund with private assets for 401(k) savers",
+      "source": "CNBC",
+      "time": "2026-12-04 17:36 UTC",
+      "summary": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity.",
+      "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564053-1796332137027-gettyimages-2292375241-US_STOCKS.jpeg?v=1796332155&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Trump adviser-turned-critic John Bolton faces possible prison sentence in classified documents case - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 16:51 UTC",
+      "summary": "Trump adviser-turned-critic John Bolton faces possible prison sentence in classified documents case\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "India's SpiceJet to halt scheduled flights for six days amid cash crunch - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 16:42 UTC",
+      "summary": "India's SpiceJet to halt scheduled flights for six days amid cash crunch\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNck9YWlRrazFDWURFMThhZklwTzR5bDdpVE5XQkdwalRYY2NKMTZOYklpbnRFUzhxYmF4aFdDakpXMHVhbWFERHRPUTlSSnRtNjFocG4tU0wxcWpLMGhGUmxaSTZCdjR6RkhTZ2xpelRnc0kwOERrV2lBYlhFTjJ1cVIxNzdOMjdhQjhrb1JzbFhXU01HcWtib0tiVU1mN2ZXNDF2bWJiUzltRzkxcFJVZno5ME5lQl9tUnBUTjZmNA?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Reformist Iraqi leader calls for disarmament, gains backing of key cleric - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 16:34 UTC",
+      "summary": "Reformist Iraqi leader calls for disarmament, gains backing of key cleric\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWjBKNkYxTU9ReU9xUWplTFJRZGtCbjBQY2h2TzJxZHhCNUljQjE1N3Z1cm1WcjJMWVBvVGJPYUpOVUgyM0tkdTFhSnpaRllSMDNBaTlnMExTZ3luQlM0dkRrQTNpVUJKRHU2UVI5Z0hoZ0RIMzd4ZkJYdmlRQmV0eFVaOE1sVHVqSmVoUnlHeGtLV0JBdVNrM3VCYThpRnU5NFh2MTZHOTB5UUxoSW5WSVh1bWxsN3BOcXFj?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
+      "source": "CNBC",
+      "time": "2026-12-04 16:27 UTC",
+      "summary": "Prosecutors are seeking a prison term of five years for Bolton, who also served as U.S. ambassador to the United Nations.",
+      "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564541-1796391899999-gettyimages-2308240543-_s014492_3s7nezyz.jpeg?v=1796391922&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "We're ringing the register on our biggest winner this week",
+      "source": "CNBC",
+      "time": "2026-12-04 16:05 UTC",
+      "summary": "Our discipline calls for us to trim stocks after extreme outperformance.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/were-ringing-the-register-on-our-biggest-winner-this-week-.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108549234-1794422029819-CNBC_INVSTNG_CLB_BB_110626_1493.JPG?v=1794423061&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Connecticut attorney general asks Yale to disclose prediction market ties",
+      "source": "CNBC",
+      "time": "2026-12-04 16:03 UTC",
+      "summary": "Connecticut Attorney General William Tong urged Yale to disclose prediction market holdings and avoid investments in companies he said violate state law.",
+      "url": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108146249-17473314802025-05-15t172157z_849875421_rc2cieasuaaw_rtrmadp_0_usa-court-trump-birthright.jpeg?v=1747331502&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Anti-government protesters gather across Lebanon in 'day of rage' called by Hezbollah - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 15:55 UTC",
+      "summary": "Anti-government protesters gather across Lebanon in 'day of rage' called by Hezbollah\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOODc0b014V1hHcERwRG5MX0FnM1ZUbUVOY3A3aUpzbHdWT1E2QjNqVXFhTWZMZGlOQ0xGdEowaUNfRVd5dEwwYUVUalB4bjgzem9YeE5VNlJ2aV9CTXhucTZ3RWVkakxrTjM2Z1l4bkM1cDJoa2ZkeFFSRmRxbFpaaHFFeVdHSXdac1ZTbGFCOUVZT1Z6Z01NTXNTbVR3VVdWYTF4WlJPTVI3Slk3MDVRRW1tSU1yclJJdHgzSFpJVzFNMExwQ3hQdnQ4R3A4TzQ?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 15:53 UTC",
+      "summary": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Iranian president says Iran is ready for dialogue with US - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 15:45 UTC",
+      "summary": "Iranian president says Iran is ready for dialogue with US\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+      "source": "CNBC",
+      "time": "2026-12-04 15:35 UTC",
+      "summary": "Wealthy investors have rushed into tax-aware long short portfolios. Competition for assets among rival brokers follows Schwab and Fidelity changes.",
+      "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108563855-1796320915302-gettyimages-669417408-CHARLES_SCHWAB_EARNS.jpeg?v=1796320929&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Pakistan PM offers to host Iran, US talks in Islamabad - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 15:32 UTC",
+      "summary": "Pakistan PM offers to host Iran, US talks in Islamabad\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONk9RakYwcUNZdXdYMlVKUmhiVV9WWnBxelVYX09qYllrRkFwcGZLZVh4LXJEZG04TnBPcmg2SGNLX2xnSUxuQ2IxYmpKLXNSMWQza3plOEN0dUZ5TGM5RGpwanBGWTF1X2VfY0QzOTRSQXZkRWpJTXBpSG50YzlFNmdZenE2WmRZQWlIbzZEZk4ycDA5c3NUTzI2ejZSMzRLc0pfSw?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
+      "source": "CNBC",
+      "time": "2026-12-04 15:15 UTC",
+      "summary": "Between record U.S. production, a South American energy renewal, OPEC boosting output, and now non-OPEC member UAE raising volumes, 2027 is a year that could bring a lot of oil to market.",
+      "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108558016-1795487247597-gettyimages-2305353843-AA_19112026_3054076.jpeg?v=1795490987&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 14:40 UTC",
+      "summary": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Philippines' Duterte takes the stand in 'politicised' impeachment trial - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 14:37 UTC",
+      "summary": "Philippines' Duterte takes the stand in 'politicised' impeachment trial\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlM4SkFGQmdTVHFnaE9EUzVYQlRYMTdmSEtXVExJcEU5bk1wbjZkUHc1dzBhYXZnVXE3ZkNGZmtIMmh6LWZQNG82bjFuSWdVNlJsdUVJNU9WR2lYRHpoMDdsZVQwQkdBRHZXdkhSc3V2MFVUNTZlc2ZQRU04MTlsYjc1ZGRWY1NxNlV5SVVHcXg5VlJMX1FXOXFNOUhVMWJhY1F2ZmlBZ1JvV1NkTWJhU0lLMjFucjNVWGF1SWR3?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Third Space Partners\u2019 Portfolio Company Quest Events Acquires Musical Chairs, Scaling Its Live Music Business with Turnkey Backstage Services",
+      "source": "BusinessWire",
+      "time": "2026-12-04 14:33 UTC",
+      "summary": "NEW YORK--(BUSINESS WIRE)--Third Space Partners, a private equity firm focused on businesses powering the experience economy, today announced that its portfolio company Quest Events acquired Musical Chairs, a turnkey provider of backstage environments, artist hospitality and staffing services for li",
+      "url": "http://www.businesswire.com/news/home/20261204581738/en/Third-Space-Partners%E2%80%99-Portfolio-Company-Quest-Events-Acquires-Musical-Chairs-Scaling-Its-Live-Music-Business-with-Turnkey-Backstage-Services/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567047386/bw_flnhy4.jpg",
+      "about": ""
+    },
+    {
+      "headline": "Our top 10 things to watch in the stock market Friday",
+      "source": "CNBC",
+      "time": "2026-12-04 14:20 UTC",
+      "summary": "The November jobs report came in shockingly weak.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108476512-1793219404860-gettyimages-2301922154-US_JOBLESS_CLAIMS.jpeg?v=1793219480&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Pathstone launches private aviation advisory as wealth managers broaden services for the ultra-rich",
+      "source": "CNBC",
+      "time": "2026-12-04 14:00 UTC",
+      "summary": "The race among wealth advisers to become rich clients' one-stop shop is moving to the tarmac.",
+      "url": "https://www.cnbc.com/2026/12/04/pathstone-launches-private-aviation-advisory-for-ultra-rich-clients.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108563929-1796324336904-gettyimages-2259543836-privatejet_1681.jpeg?v=1796332438&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Oil extends decline as rising US inventories offset Middle East disruptions - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 13:44 UTC",
+      "summary": "Oil extends decline as rising US inventories offset Middle East disruptions\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Why this venture capitalist is betting on a token for U.S. home prices",
+      "source": "CNBC",
+      "time": "2026-12-04 13:01 UTC",
+      "summary": "MetaProp, a venture capital firm, is backing a startup called USHP which bills itself as \"the first tokenized liquid index product tracking U.S. home prices.\"",
+      "url": "https://www.cnbc.com/2026/12/04/why-this-venture-capitalist-is-betting-on-a-token-for-us-home-prices.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561032-1796071652913-gettyimages-2301221761-yanow-housingm261021_npkJl.jpeg?v=1796071662&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 12:22 UTC",
+      "summary": "How an Omani smugglers' cove became front line in Iran's war on shipping\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Hungarian PM says former PM Orban used intelligence agencies for political goals - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 12:05 UTC",
+      "summary": "Hungarian PM says former PM Orban used intelligence agencies for political goals\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXUtUmgtbi1nQnZSR196T181NXhnZDlmQVRRQ2xod3BKMVRISXRTWkotX0k5ZmNzQVN6dzRPbWowdTlOd21RZUtPRFZMenNwV2pKMjBJT3FtbjVHUTk2SjlVRDlaNDJ5YlBpMk5HUmVJVmhPZWtoRnJydTZvTXFDcFdjTTRJWmFXa2ZTTHpUdXZURDRRbnc4NG0wTEFZY2tZNnBLZ2tReFVnekxYbkZjak53dkVUQ25oenc?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+      "source": "CNBC",
+      "time": "2026-12-04 12:04 UTC",
+      "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Jensen Huang\u2019s brutal congressional hearing was just the start for Nvidia. Here\u2019s what comes next",
+      "source": "CNBC",
+      "time": "2026-12-04 12:01 UTC",
+      "summary": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564013-1796329859278-gettyimages-2308110806-kbd17903_lsdz8eqd.jpeg?v=1796329887&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "What is Russia's Sarov nuclear arms research centre, where five staff were killed? - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 11:59 UTC",
+      "summary": "What is Russia's Sarov nuclear arms research centre, where five staff were killed?\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXhWVS1ESkVHam02UkpZaV9wTW9GZUVMODJhcWtFN3JPNEdma21MdnNrbEdyZUlLZDlTcmNRb2tKSHV3ZXF2dVR2TTBTcGR3TncwOE9rMWdNZ1ZncXN0M1ZieXQxMmpxNW9tSHlZT2RadmR5UFF4MXhia0FwV1YyU0JmUnVDblAxc3ZUOVJ0dkdPUExNNnVPb19odnlCcktWbVEzdTlwcHFoYU45S0dzNVBfczRicDVtZ3RfUmlB?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Top ally distances himself from Lebanon's Hezbollah as US and Saudi up pressure - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 11:52 UTC",
+      "summary": "Top ally distances himself from Lebanon's Hezbollah as US and Saudi up pressure\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWDc1R1VxM0hHd3IybHRiaVN1MTZQVHVIdnZvTjFaUE1HN2YyZWFkdjUwYmE0eERPWFRBek5WLXl6TnNybldiLXRZYzlXbWtNLXpDNDh6aUJhQzhpS1dmdk1hckFQb3o5ZlN4MU9tQXAxaDBSSVRjNnBUWVBnWGt3dmt3WVNZRFNpekVLUVgzbm5fd1VBRnc0bVVkMXJpVC1VR3g4OG84dUVJTktUcWRXVjQ1b0hjTURwbWRFYg?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 11:23 UTC",
+      "summary": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "OECD lifts global growth forecasts as economy weathers energy shock - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 11:08 UTC",
+      "summary": "OECD lifts global growth forecasts as economy weathers energy shock\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkJ6WHByLUdJM0dHYlVOWndCQjdwMFZCelNzVnZjLUx5dmRkNmtrbmZsd210UHNsNFFNd1ctSEYwY3lGbjJfeHl4X0dkeERBTDh6TTBQQ2dsTlBYZDFxODBLRGJBTHhnWUZidVNCdVJ1czFHS2VtemVJQ0tBNjdaYzVMLW1fQk9kOXFhSHBZVWFKZE40Q3JZY3pCVkt6bm1RV2RJZUoweVYzY1BfUTRkX0Rn?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "CNBC\u2019s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+      "source": "CNBC",
+      "time": "2026-12-04 11:00 UTC",
+      "summary": "CNBC\u2019s 2026 Formula 1 team valuations rank Ferrari first at $10 billion, with the sport\u2019s 11 teams averaging $5.4 billion.",
+      "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108562695-1796234316600-gettyimages-2281537894-sg024104_wqgsqsnx.jpeg?v=1796323301&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Ethiopia's Prime Minister Abiy to become president following constitutional changes - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 10:51 UTC",
+      "summary": "Ethiopia's Prime Minister Abiy to become president following constitutional changes\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNktEMi1fUExqdzZ1RGRnYTc0M05laWxSODJNSll2U05MdmcyTDhsY1plai03NFljbHN2cWxNRWNva0NQMEhIQVUybGZfS1lrZ3cxNm1DclJyMHZtZXZjQ2Y4N3VvZ2swQ3dHYnBuOHhKQVd0Nk9zdlFQelVqUV9FVG9JeldVYXlqemVKTE1tYllHa2Fib2Nud2ZsNHlUcjVObFFUOUZkQllZOElaOS1ENy1jaXM3NGY2cnpzeEpsT1lhS1FqZDM4?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "EXCLUSIVE: Chinese AI firms halt IPO plans after Shanghai party chief's downfall, sources say - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 10:50 UTC",
+      "summary": "EXCLUSIVE: Chinese AI firms halt IPO plans after Shanghai party chief's downfall, sources say\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFh6MVpqTWs3T19nWS1tUjV3TzQxdWN6WDJCTExWWG5UUzkxdDdVR2dZV2Z3NzZfZ082SnRmUXJ0ZndXNHRVXzRYdkNUZExZODhWdFd4dGl1WUZ1VnhmT3h3RXNBYVVGSDNaLTVYMEtlanVXaVB4YmUzaGFzTFBacUY1d3dVeGhsVGd6andfZS1IdTJRTVRjd1VnRTVVem9kWWtodzVTV2NIODIyOHVTV1J5NFhfMzNfckg3NVdORVJZUTd0TWZN?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 10:35 UTC",
+      "summary": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT3loLWE3eFRHX19EakRiZWJZWEZYeXBxTWJSbnRuS0pTbHQxVFR2aW85a0UwbnVDTC1PUnEzc09SYWdlNUhrOGdJR1Q5MThrY2FubVhGLUZWNHNLOWxIVXNUSVZlOVBqM1RPUWtrRWswZjBDNlp0M29JZ1VLRFMyQjVjSEZKamRlOWhDZjg2eTFoTzAxNUZGQnBmMEJMTDVGU0NxTG9INnZ5VHlVWmpucWpOeHA4MjA?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 10:05 UTC",
+      "summary": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON1pCVVN1Rm1pZG9KaVRKODM5UzN6Ti13Wmppdldtd010blRQQTlWMURGTEFoVzhrXzNYNGNDUm03SlB5VUNUT2Qtb1k2aG5TQlk1OWJZUUthd2FpbnVuQzRmM0FUUVdEZWJPdEZoSFNEN3FIaW1qTHRTOGZET1MtanhPOS1CbzJNSmFHblpqenBKQkFhMkk2YW9IVnFxcUJTM0JaenpKTncwdUU0Z3BFcGNMTTRXa2JVRGc?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Treasury yields move lower as investors await jobs data",
+      "source": "CNBC",
+      "time": "2026-12-04 09:51 UTC",
+      "summary": "Treasury yields were lower on Friday, as investors await crucial jobs data ahead of the Federal Reserve's final interest rate decision of 2026 next week.",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108559384-1795622917249-108559384-1795622825736-gettyimages-2306838308-anotherday43813121_bpoilpto.jpg?v=1796047804&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 09:42 UTC",
+      "summary": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "South Korea court reduces Yoon's jail sentence in North Korea drone case to 23 years - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 09:25 UTC",
+      "summary": "South Korea court reduces Yoon's jail sentence in North Korea drone case to 23 years\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc01FeDZtNGJrWkc3UENVYUZXcm5JUHFNc3ZpY0UyX1NuNWJodTZzUjFyZlZQUXZJdzIzQ1hTU2thQTBMeGZjUGZmUVNoYjY2Z09pNzlfY2psSkx2U3FNZkhaQW43ajdXdHlndkpTcENDYWtjTGVpQ3YzUGpITUpiWDZqemN5NWtHVmFCYmZnUklzMm43WTVQNzlFcFdtWjNjbDdTZXNqS1Z6Mnkwdm9scEJvVlJOUVdDY2dzOTVaVl8xTzBBdVZyUW5BM08?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 09:04 UTC",
+      "summary": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Woolworths says 14 million Australian customers' data exposed in cyber breach - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 08:24 UTC",
+      "summary": "Woolworths says 14 million Australian customers' data exposed in cyber breach\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "India central bank sees no systemic risk in gold loans, urges restraint on auctions - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 08:14 UTC",
+      "summary": "India central bank sees no systemic risk in gold loans, urges restraint on auctions\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2VhZjhvY2tZU1hwQmxHZjhja0pzOUtRNkJhSDJDMEgzbHFhV0xIVm9PaXVuX1Vka01FR2o5RGlEYXZUdzExVUJuN1VTbzdRM182ejI3R1FPZWdHZ0FqMTFKWmduYzdVREV0SXFjWUg4dGcyZmhwd0NsblRDTDhxT2lwQVd2UGZYMXNiYkxBZDJwT1FId0p2MnRXZkNodlZEMHVXWl9KeWFBSm1mSHVXS0I4ZW1ZWnRwUHp1ajE5OHVydw?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Clock ticking, US senators see path to deal to avoid government shutdown - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 08:06 UTC",
+      "summary": "Clock ticking, US senators see path to deal to avoid government shutdown\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGZl85Z1hvRFZPUDlfbVk3NFJ5UXRJLXhvdWZlQ2R5V0tJdkVFaWNTVVg3Tml5Z29BaTZsclJZZU9RalZTZUtadFowdmowWjVSTEZNYUlaYTNPRGpfcHhhSnZFZnJKZVhydHdVeVNrcUlDcWlfQVBGSXFSbW1JcnVJZWxudWNLREh4a2VnV3AtUUZBVHNsNVRlMWNaa0E4a2l1RlhMQTBLX2hIRHAydDdCUzdTMkdMT3c?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Russia summons UK and French ambassadors over alleged Burnham-Macron call - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 07:37 UTC",
+      "summary": "Russia summons UK and French ambassadors over alleged Burnham-Macron call\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnptQ1BxTUVlVGxzaUxNa0NhY0pnVk5wT2t0UUY1VndxakdWZkh3bTdGN0Z5clQzN2hMRlJEZ0VKNjVfZTVveG50bF9XVF9HQnc0dWo0NE5za3dCcV9CNXgwZ0lRX25iOXBvTERnSFUyOXNFZUxXT3NqNUs3bzZlU0llMHlnS1h4c1lPSmFtQ1BnMU0tNGYtaW15djNJWTFSZ1ktMGEyeEtYOE52cHBKZQ?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 07:36 UTC",
+      "summary": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Slower pace of US job growth anticipated in November after October's surge - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 05:04 UTC",
+      "summary": "Slower pace of US job growth anticipated in November after October's surge\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGdsdkdKQWI2bWdMQ0xOVHE2blBMdXdmR1N4Ry10RExINTFNMnFELXJRbklzc1dwX1JNazdUd2NhVjhWYjlVa21jX0JROUxJMC1ZMVNnN0VCeUhodW5XOWN5YUJacTU4QXVCbzdDS002bXJTT1lPWlBiejE0aTJmNUVDOVVoU1B1RHFVTUxmMXZaczFqTjNsOC1iRzFRU3BzZnE4NVBhVTNiUk1ia2JSa2tn?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "At least 15 dead in India's Odisha from suspected fake liquor - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 04:48 UTC",
+      "summary": "At least 15 dead in India's Odisha from suspected fake liquor\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2x1bEktWHVucHdLWld2dGd3cDNQZ2UyOTZTUzBKUjFTVDhzZTg3TDZ3WlNCUDYtZ0VSSWZSa0I0S1Z0LVljcGN5eWFZRmpSLVpWd1FJUk1DOFlmbS14eWhtMlVQemdROE1sbTNiQVZpbW1wQnUyWnBIVUowQ0VSZEZqS0hoOUdpUmY3NjRSS2hfR3RlTVBFdWtLQng2dw?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Indonesia central bank remains in the market to stabilise rupiah after new record low - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 01:40 UTC",
+      "summary": "Indonesia central bank remains in the market to stabilise rupiah after new record low\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaHhFWkxKbHZQeHRtZVozZ01RLVB6dy00M0lqN2VIbDRleXltLWJEM0FNN1pyVXdMSnYzbE5vT2FJX2xlaW51VTNEQ3NBSzF4a2Ryd3FEVlQ2UzhKZDVCeUpzWXdRcXdxZnliOUc4SnhBV1RjQ0VBYUU4ekpkQUsySFdmVnd5aF9wZEVqYXZCRVZoa0pCWlZnSVlRMVkyREx5SV9hV185RGFTRG52ckpha2s2d2VnRHg4T205Y1ExVTNIdXRPVGZ5blBJV19mdw?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Settlers return to West Bank outposts after Israeli raid - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-04 01:26 UTC",
+      "summary": "Settlers return to West Bank outposts after Israeli raid\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzJwVUo4cXdWVkNXSnJlQzlGcnh1dHhzbGFfYTFaTXYyaHhUVEZHR19DSWNiODdvTGc4amZDaHA4QngtekxFLWlBY0U4bGNoVHhZOFRUaElyRjRNazJPTzJWZVRjeEpCbVMxRDBKeUlHT3ZMY2JmVHZwSUZaMnQxa1BIZE40NFpMelI2N0hzeDRBSTdxNENBOTQzcjdiY3VTa3hNUXg1bENwaFU?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Why BHP is investing in copper smelting as the West retreats - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-03 23:43 UTC",
+      "summary": "Why BHP is investing in copper smelting as the West retreats\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFB6VUxwTFJIMkRjQXl4Y2Z5SDJteF9wUGRZM1NNOGU2bW9GMkxkcGFuWFVNX2w4ckVyMGpoUjBEVGhzcWRQZE1xd0J4WUlFa1NXWUVEbDBGTi1GSjA2cGpzaFFyV0lvWUhKWmZqM0JZOE1BQlRMSGw5eFZ1UWRUSENvVkRXcWtUNy1YOFVzNVo2REJsT2d6U1lrZUdvVU5vMHIzcFlVSDY?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Brazil unveils airline aid package with up to $540 million in financing - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-03 22:54 UTC",
+      "summary": "Brazil unveils airline aid package with up to $540 million in financing\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVdyT3dCUDhRRWhMb0t1UXBBUFVEYnROTl9lVlY3aDNQYmZzUkFpbzVMVnUyRUplUXBYOFVHdk8wZ041UFpvOGxBblNUcmVTUmNqRnlIYlNvdmpUWEp1dzF0NEwzRzRMODFiTVdWZ0M2TDZrdGpDTmJFUF9pWXh3MzVDMzQ0QktqRDNIdHNaaHdXYmZuS1FOTDR5RHIydG00bWpJQ05XdmRmVHNULS1ta1lFeWJkdw?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Nocopi Technologies acquires specialty chemical maker InTerraChem",
+      "source": "SeekingAlpha",
+      "time": "2026-12-03 22:37 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4679380-nocopi-technologies-acquires-specialty-chemical-maker-interrachem?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "Mercedes-Benz, UAW back revised legislation to ban Chinese vehicles in US - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-03 22:25 UTC",
+      "summary": "Mercedes-Benz, UAW back revised legislation to ban Chinese vehicles in US\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1I1NHBabzZ0QWJEc0tNX0c5SUhDTjRwTW1ndEZNeGRVTnpIMTBzTGs5dnVwcWNwVzB0TDFCUkU5Qmp0NU54elF5S2FRZjkteVlUZHZOd1dwTFV3NVZGb1FsS3pGWDVBUldwVHhxdTR5a1V1amc1TWRiel9uX1VXSmJzdllVRm9TMUNPdXRaaEFHZDh5cFVoOWRGNlNOOFg3SGhVcHVSWFdLQjJC?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "Peace Acquisition to merge with Lumivance Technologies",
+      "source": "SeekingAlpha",
+      "time": "2026-12-03 22:24 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4679378-peace-acquisition-to-merge-with-lumivance-technologies?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "China moves US scholar Min Zin to criminal detention facility, State Dept says - Reuters",
+      "source": "Reuters",
+      "time": "2026-12-03 22:15 UTC",
+      "summary": "China moves US scholar Min Zin to criminal detention facility, State Dept says\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWHlhblZDQTZ1MmlhOW8tSmZsVTV0NnJkVGd3Y3RGSlFwOWdzMnBwaHMzNGMzbmt5SEZ2XzJHaEF3bnVkR3UzTlZ0N2IzNy1LakU3XzFJSXFGOFNHSWg1UkpHMmx4a2Y4WFRlSGVOZGlPMEZSTWE0SUdsVDluNFNDX2lWaENNbHd4ODZrUklseFV3UndXT1Jid3ZPUHd2LUZrT3hLWEMyYnNyTWdET1dkcG5yQUtKaUdLeXF1a29taw?oc=5",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg",
+      "about": ""
+    },
+    {
+      "headline": "DoorDash/Instacart deal appears anticompetitive, senators say",
+      "source": "SeekingAlpha",
+      "time": "2026-12-03 21:53 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4679360-doordashinstacart-deal-appears-anticompetitive-senators-say?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+      "source": "CNBC",
+      "time": "2026-12-03 21:37 UTC",
+      "summary": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108013466-1722342640910-gettyimages-1726779631-AUSTRALIA_SXSW.jpeg?v=1722342663&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "Tesla, SpaceX deal may come before Christmas - CNBC (update)",
+      "source": "SeekingAlpha",
+      "time": "2026-12-03 21:31 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4679212-tesla-spacex-deal-may-come-before-christmas---cnbc?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+      "source": "CNBC",
+      "time": "2026-12-03 21:22 UTC",
+      "summary": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.",
+      "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108109388-1740777390463-gettyimages-2201868023-AFP_36YU4CE.jpeg?v=1796327275&w=1920&h=1080",
+      "about": ""
+    },
+    {
+      "headline": "MPT hires advisor to find a not-for-profit operator for Massachusetts hospital",
+      "source": "SeekingAlpha",
+      "time": "2026-12-03 21:21 UTC",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4679316-mpt-hires-advisor-to-find-a-not-for-profit-operator-for-massachusetts-hospital?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "image": "https://res.cloudinary.com/whirlpooldata/image/upload/v1567050932/sa_jgen9y.png",
+      "about": ""
+    },
+    {
+      "headline": "2 Dividend Stocks I'd Buy in December to Collect a Paycheck Every Quarter for Life",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:50 UTC",
+      "summary": "Clorox and Coca-Cola are two of the more relevant considerations for investors prizing long-term dividend growth.",
+      "url": "https://finnhub.io/api/news?id=b99143bee50378f7d1f0c079247b617c7fa04d9a05da11684419bbcf96b074f2",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "NVDA"
+    },
+    {
+      "headline": "KNOT Offshore Partners LP Q3 2026 Earnings Call Summary",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:49 UTC",
+      "summary": "Moby summary of KNOT Offshore Partners LP's Q3 2026 earnings call",
+      "url": "https://finnhub.io/api/news?id=c7a440e2b2f099122402e1bec3a5a97be0431ea1106e69e570e2ef245c22e700",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "NVDA"
+    },
+    {
+      "headline": "1 Reason Quantinuum Could Be the Best Quantum Computing Stock to Buy Before 2027",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:48 UTC",
+      "summary": "It's currently beating Google and IBM in the race that matters most. Can it keep its lead?",
+      "url": "https://finnhub.io/api/news?id=4adfd7b55e9bd3732ecd6adbfa3774b5cdbb07a1f87eae88f040588d941d22f2",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "GOOGL"
+    },
+    {
+      "headline": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle\u2014Why Search Is Losing the Institutional Crowd",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:45 UTC",
+      "summary": "Two of the sharpest hedge fund managers walked away from Alphabet just as its cloud business exploded. Their next moves reveal what big money fears about search, and which AI spender still worries even the buyers.",
+      "url": "https://finnhub.io/api/news?id=a034f6b9356257e0aa2f865049caaf19407c6722374d14d55feb6f045ab6b24a",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "AMZN"
+    },
+    {
+      "headline": "Prediction: This Magnificent Seven Stock Will Double by 2030",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:41 UTC",
+      "summary": "Alphabet trades about 30% below its high even as its cloud business grows at a record pace. The math for doubling is more reasonable than it sounds.",
+      "url": "https://finnhub.io/api/news?id=f11263dd7f6e110d0eaba7e851bb161f117ea5a4657758ce97abc8bdb33cd238",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "GOOGL"
+    },
+    {
+      "headline": "Tesla Has \u201c1.7 Million Paid FSD Customers,\u201d Musk Says. That\u2019s a Problem for Mobileye",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:35 UTC",
+      "summary": "Key TakeawaysTesla says it has 1. 7 million paid FSD customers, and three of four North American buyers sign up for it when they buy the car.",
+      "url": "https://finnhub.io/api/news?id=342febecbf1962302ace10166fd61316d8e039314cdc827b450401993da55417",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "TSLA"
+    },
+    {
+      "headline": "Musk Says Tesla\u2019s AI5 Chip \u201cHopefully Reaches Volume Production in Q2 Next Year.\u201d Optimus Gets It First",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:34 UTC",
+      "summary": "Key TakeawaysElon Musk said Tesla\u2019s AI5 chip should reach volume production in the second quarter of 2027, and Optimus robots will get it first. Taiwan Semiconductor Manufacturing and Samsung Electronics are both building AI5, so the chip is the most believable part of Musk\u2019s timeline.",
+      "url": "https://finnhub.io/api/news?id=95910e817f4120fad4febe98c9763eeb9c4f6e443bc1e58cc507ecbb8330e18e",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "TSLA"
+    },
+    {
+      "headline": "Prediction: The AI Boom Is Just Getting Started for This Magnificent 7 Stock",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:33 UTC",
+      "summary": "Alphabet's cloud unit is outgrowing Microsoft and Amazon, yet the stock trades at a fraction of their earnings multiples. A fall sell-off opened a strange gap, and one risk in the spending numbers could keep it from closing.",
+      "url": "https://finnhub.io/api/news?id=2e9b03767c03d167a142834bd89ad71568495d957d0d08bf215d3ad7d7cba8c7",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "MSFT"
+    },
+    {
+      "headline": "This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:33 UTC",
+      "summary": "Most people expect a value fund to be full of banks and oil producers. This one leans on the market's biggest tech names yet still undercuts the S&P 500 on price, and the tradeoffs are easy to miss.",
+      "url": "https://finnhub.io/api/news?id=b1c3693fd7a500d24d5dd5e7cdf436ecd4466d1f6404b187c02b9e651885d4f6",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "AAPL"
+    },
+    {
+      "headline": "Lockheed Martin's new missile is 'not quite as good,' on purpose",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:33 UTC",
+      "summary": "Lockheed Martin swapped out its priciest parts to build a strike weapon Europe can afford.",
+      "url": "https://finnhub.io/api/news?id=abe3950539de74e0b562693842318ea622a96cfe0f123d1f2dc198f988980fc4",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "LMT"
+    },
+    {
+      "headline": "Update: US Equity Indexes Drop as OpenAI Revenue Slowdown Rumors Hit Technology",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:32 UTC",
+      "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
+      "url": "https://finnhub.io/api/news?id=3fbebebf19e0a5431d9a974ac0ab0afb025cf3e07be65b8bddd780ea9590be6c",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "MSFT"
+    },
+    {
+      "headline": "Best stocks to own during an AI rotation: defensive screen results",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:23 UTC",
+      "summary": "Investing.com -- Past AI sell-offs have followed a pattern.",
+      "url": "https://finnhub.io/api/news?id=229b5d8dd6c2aeb279142f06d52ab3eef7e635ee38cca493fa8d6d36e3d4de16",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "MO"
+    },
+    {
+      "headline": "Ulta inks multiyear partnership with NFL",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:22 UTC",
+      "summary": "The tie-up, which spans product, content and experiences, comes as the beauty retailer raised full-year guidance.",
+      "url": "https://finnhub.io/api/news?id=2ac973ef1c9191f52443db6e87531cbbc673b6936765e436eb31d0b1fdca62e3",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "ULTA"
+    },
+    {
+      "headline": "JPMorgan nears potential \u20ac250 million Paris office sale to tenant Barclays -report",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:18 UTC",
+      "summary": "Investing.com -- JPMorgan Chase & Co's (NYSE:JPM) asset management arm is reportedly in discussions to sell Barclays PLC's (LON:BARC) Paris headquarters directly to the British lender, according to Bloomberg. The potential transaction follows JPMorgan\u2019s decision earlier this year to list the propert",
+      "url": "https://finnhub.io/api/news?id=d47a4a629cc933e32a21b0634fd6a732fc10d2d9fb5ae28965071af01258997a",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "JPM"
+    },
+    {
+      "headline": "Amazon cuts hundreds more jobs, hits popular reading platform",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:17 UTC",
+      "summary": "The retail giant\u2019s latest layoffs affect Goodreads and Kindle as its corporate restructuring continues ahead of the holidays.",
+      "url": "https://finnhub.io/api/news?id=eb657d4653d6262891322072cbf90af34b35631b0a469033d330f30108eff070",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "AMZN"
+    },
+    {
+      "headline": "The 10-Year Treasury Is Back Above 5%. Verizon, Altria and Realty Income Yield More, and Keep Raising",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:12 UTC",
+      "summary": "Key TakeawaysThe 10-year Treasury closed at 5. 08% on Dec.",
+      "url": "https://finnhub.io/api/news?id=ec585dd9fb8af56bc40fd7974895c429dd12f9068a7657598e055decb72bb207",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "MO"
+    },
+    {
+      "headline": "Prediction: Meta Platforms Will Hit $10 Trillion by 2036",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:10 UTC",
+      "summary": "To justify that market cap would require it to generate roughly $1.5 trillion in annual revenue, about 6 times today's level.",
+      "url": "https://finnhub.io/api/news?id=8ee9e4972894bc150d704aaf0e78502515260077d206c9f8f3842dac347fcb45",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "META"
+    },
+    {
+      "headline": "Stock Market Review: Nasdaq Slashes Weekly Gains On Nvidia, OpenAI Reports; Cybersecurity Strong",
+      "source": "Yahoo",
+      "time": "2026-12-04 17:03 UTC",
+      "summary": "The stock market indexes rose for the week, but the S&P 500 and Nasdaq lost key levels Friday on OpenAI and Nvidia news.",
+      "url": "https://finnhub.io/api/news?id=b72e3f164e73743358e77fa2f923f004cbf1c09f59797a29d6fb7d3c1db5ed9d",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "ULTA"
+    },
+    {
+      "headline": "Why Is Apple the Only $5 Trillion Company on the Planet?",
+      "source": "Yahoo",
+      "time": "2026-12-04 16:57 UTC",
+      "summary": "Nvidia's sales doubled while Apple's grew 12%, yet Apple now wears the crown. Here is what investors appear to be paying for.",
+      "url": "https://finnhub.io/api/news?id=f90a8ed9a54d77dc42ae716318e666032b6b0c22ba21fb06b7248c173d5fdb88",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "AAPL"
+    },
+    {
+      "headline": "AppLovin vs. Snap: Which Stock Is a Better Buy for 2027?",
+      "source": "Yahoo",
+      "time": "2026-12-04 16:52 UTC",
+      "summary": "AppLovin is growing fast and keeping most of its revenue as profit, but growth is expected to cool. Snap has a huge audience and is finally profitable, but its ad business is barely growing.",
+      "url": "https://finnhub.io/api/news?id=6b2bab2893cdf5606965bb72333e56abf10d951d6703ed5402d2666219412cb0",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "META"
+    },
+    {
+      "headline": "Senators Tell the DOJ DoorDash\u2019s $17 Billion Instacart Deal \u201cAppears\u201d Illegal",
+      "source": "Yahoo",
+      "time": "2026-12-04 16:43 UTC",
+      "summary": "Four senators want the DOJ to stop DoorDash from swallowing Instacart, yet investors barely blinked. The real stakes sit in a signed contract, a long regulatory wait, and one stock priced almost entirely on whether the deal survives.",
+      "url": "https://finnhub.io/api/news?id=8b6e7ac21784b13b30588af2deb79d4652cc4b51f0d31cd47edff0f353dec79b",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "JPM"
+    },
+    {
+      "headline": "A $31 Million Reason Why Lockheed Martin Stock Is Rising Today",
+      "source": "Yahoo",
+      "time": "2026-12-04 16:05 UTC",
+      "summary": "Lockheed Martin Lands $31 Million Navy Deal. Submarine Modernization Gets a Boost",
+      "url": "https://finnhub.io/api/news?id=7cbb47e46719184928761def96a83987766b08d48fa10c0cf4a7c5ea64099583",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "LMT"
+    },
+    {
+      "headline": "ConocoPhillips (COP) Is Up 0.50% in One Week: What You Should Know",
+      "source": "Yahoo",
+      "time": "2026-12-04 16:00 UTC",
+      "summary": "Does ConocoPhillips (COP) have what it takes to be a top stock pick for momentum investors? Let's find out.",
+      "url": "https://finnhub.io/api/news?id=4138f7e92ca0575b4bc19cb3780f3638455cd1d2dd89fdd34321a5f13e61de4d",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "COP"
+    },
+    {
+      "headline": "Allegiant Travel (ALGT) Up 10.1% Since Last Earnings Report: Can It Continue?",
+      "source": "Yahoo",
+      "time": "2026-12-04 15:30 UTC",
+      "summary": "Allegiant Travel (ALGT) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+      "url": "https://finnhub.io/api/news?id=6352d0b9318884af2c678a4a8e2052b4fa84ac12e0a9bf405639f6b8a75d8281",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "LUV"
+    },
+    {
+      "headline": "Battlefield Management System (BMS) - Global Strategic Business Report 2026: Secure Share of a $15 Billion Market by 2032 as BAE Systems, Elbit Systems, General Dynamics, and Thales Accelerate",
+      "source": "Yahoo",
+      "time": "2026-12-04 15:10 UTC",
+      "summary": "Target AI, secure communications, cybersecurity and interoperable BMS platforms, using segment and regional insights to identify revenue opportunities.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Battlefield Management System (BMS) - Global Strategic Business Report 2026\" has been added to ResearchAnd",
+      "url": "https://finnhub.io/api/news?id=1d542c3169d8568af092c1fb9da4eaa80b1eef2272deb96149c617cdee33e10f",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "GD"
+    },
+    {
+      "headline": "Why Did Accenture Stock Jump?",
+      "source": "Yahoo",
+      "time": "2026-12-04 15:08 UTC",
+      "summary": "Accenture stock rose 6.1% on Thursday, December 3. The S&P 500 gained 0.1% the same day. The day before, Accenture and India's Jio announced a plan to form a new AI company together. Accenture did not rise alone, though: International Business Machines gained 8.7% and Booz Allen Hamilton 11.3% the s",
+      "url": "https://finnhub.io/api/news?id=ea840df3ade80db54fe5b6e5eff7a81d4dda20ac412e1d92c269bbee4491db87",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "BAH"
+    },
+    {
+      "headline": "Strength Seen in Booz Allen (BAH): Can Its 11.3% Jump Turn into More Strength?",
+      "source": "Yahoo",
+      "time": "2026-12-04 14:53 UTC",
+      "summary": "Booz Allen (BAH) was a big mover last session on higher-than-average trading volume. The latest trend in earnings estimate revisions might help the stock continue moving higher in the near term.",
+      "url": "https://finnhub.io/api/news?id=c559da30e72ab89ab82fe28c32fc4d3905207b7ea0d10802baa57ca527089194",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "BAH"
+    },
+    {
+      "headline": "Global Wearable and IoMT Medical Devices Market Report 2026-2030 | Capitalize on AI Remote Monitoring with Key Players Apple, Samsung, Abbott, and Medtronic",
+      "source": "Yahoo",
+      "time": "2026-12-04 14:37 UTC",
+      "summary": "Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Wearable and IoMT Medical Devices Market Report 2026\" has been added to ResearchAndMarkets.com's offering. The global wearable and Internet of Medical Things (IoMT) medical devices market is experiencing rapid growth as healthcare providers, patients and te",
+      "url": "https://finnhub.io/api/news?id=8cea27d850c18a59794d75227252ab25f60c07d2f1f6a3580f07919404a38af1",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "MDT"
+    },
+    {
+      "headline": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next",
+      "source": "Yahoo",
+      "time": "2026-12-04 14:24 UTC",
+      "summary": "Gulf energy facilities are under attack, yet crude keeps sliding. Traders seem to be watching something bigger than today's outages, and one energy giant shows why the pain may not hit every investor equally.",
+      "url": "https://finnhub.io/api/news?id=a539a220b87726ec067e1ec479153a46fbc178ffe110ff4f673e6d5c016d0157",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "COP"
+    },
+    {
+      "headline": "Want $1,850 In Passive Income? Invest $18,750 In Each of These 4 Berkshire Dividend Stocks",
+      "source": "Yahoo",
+      "time": "2026-12-04 14:18 UTC",
+      "summary": "Berkshire's biggest bets get the headlines, but its quieter holdings quietly pay out every quarter. One is a newspaper, another a homebuilder battered by mortgage rates. Which four earn a spot, and which one pays the most?",
+      "url": "https://finnhub.io/api/news?id=80ab01512a8d0134ffb6d3a6a4cde80978f9d1bd026d318abc8f0f12e97fca23",
+      "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "about": "KR"
+    }
+  ]
+}
