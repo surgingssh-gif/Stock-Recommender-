@@ -285,11 +285,22 @@
     "sign": 1
   },
   "2026-11-27:BAH:target": true,
+  "2026-11-27:CNQ": {
+    "level": 1,
+    "sign": -1
+  },
+  "2026-11-27:CNQ:stop": true,
   "2026-11-27:VLO": {
     "level": 1,
     "sign": 1
   },
   "2026-11-27:VLO:target": true,
+  "2026-11-30:ASR": {
+    "level": 1,
+    "sign": -1
+  },
+  "2026-11-30:ASR:stop": true,
+  "2026-11-30:BRX:stop": true,
   "2026-11-30:CTAS:stop": true,
   "2026-11-30:TRGP": {
     "level": 1,
@@ -299,8 +310,40 @@
     "level": 1,
     "sign": -1
   },
+  "2026-12-02:RIG:stop": true,
+  "2026-12-02:XOM": {
+    "level": 1,
+    "sign": -1
+  },
+  "2026-12-02:XOM:stop": true,
+  "2026-12-03:LNG": {
+    "level": 1,
+    "sign": -1
+  },
+  "2026-12-03:LNG:stop": true,
+  "2026-12-03:META": {
+    "level": 1,
+    "sign": 1
+  },
+  "2026-12-03:META:stop": true,
   "2026-12-03:UNF": {
     "level": 1,
     "sign": -1
-  }
+  },
+  "2026-12-04:ACN": {
+    "level": 3,
+    "sign": -1
+  },
+  "2026-12-04:ACN:stop": true,
+  "2026-12-04:CHKP": {
+    "level": 1,
+    "sign": -1
+  },
+  "2026-12-04:CHKP:stop": true,
+  "2026-12-04:COP": {
+    "level": 1,
+    "sign": -1
+  },
+  "2026-12-04:COP:target": true,
+  "2026-12-04:GD:stop": true
 }
