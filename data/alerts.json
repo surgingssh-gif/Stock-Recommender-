@@ -281,7 +281,7 @@
   },
   "2026-11-26:WMB:target": true,
   "2026-11-27:BAH": {
-    "level": 2,
+    "level": 4,
     "sign": 1
   },
   "2026-11-27:BAH:target": true,
@@ -322,7 +322,7 @@
   },
   "2026-12-03:LNG:stop": true,
   "2026-12-03:META": {
-    "level": 1,
+    "level": 2,
     "sign": 1
   },
   "2026-12-03:META:stop": true,
