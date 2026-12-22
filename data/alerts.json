@@ -290,8 +290,13 @@
     "sign": -1
   },
   "2026-11-27:CNQ:stop": true,
-  "2026-11-27:VLO": {
+  "2026-11-27:ULTA": {
     "level": 1,
+    "sign": -1
+  },
+  "2026-11-27:ULTA:stop": true,
+  "2026-11-27:VLO": {
+    "level": 2,
     "sign": 1
   },
   "2026-11-27:VLO:target": true,
@@ -306,6 +311,7 @@
     "level": 1,
     "sign": 1
   },
+  "2026-11-30:TRGP:target": true,
   "2026-12-02:RIG": {
     "level": 1,
     "sign": -1
@@ -327,9 +333,10 @@
   },
   "2026-12-03:META:stop": true,
   "2026-12-03:UNF": {
-    "level": 1,
+    "level": 2,
     "sign": -1
   },
+  "2026-12-03:UNF:target": true,
   "2026-12-04:ACN": {
     "level": 3,
     "sign": -1
